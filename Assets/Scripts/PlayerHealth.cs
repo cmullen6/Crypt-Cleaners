@@ -18,6 +18,11 @@ public class PlayerHealth : MonoBehaviour
     [Header("Hitstop")]
     [SerializeField] private float hurtHitstop = 0.08f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip[] playerDamageAudioClips;
+    [SerializeField] private AudioClip playerDeathAudioClip;
+    [SerializeField] private AudioClip resurrectAudioClip;
+
     private int currentHealth;
     private bool isDead;
     private bool deathSequenceStarted;
@@ -79,6 +84,14 @@ public class PlayerHealth : MonoBehaviour
 
         currentHealth = Mathf.Max(0, currentHealth - damage);
 
+        // Plays damage audio clip
+        if (playerDamageAudioClips != null)
+        {
+
+            AudioManager.instance.RandomSoundFXPlay(playerDamageAudioClips, transform, 1f);
+
+        }
+
         if (currentHealth <= 0)
         {
             BeginDeathSequence();
@@ -96,6 +109,14 @@ public class PlayerHealth : MonoBehaviour
     {
         if (deathSequenceStarted)
             return;
+
+        // Plays death audio clip
+        if (playerDeathAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(playerDeathAudioClip, transform, 1f);
+
+        }
 
         deathSequenceStarted = true;
         isDead = true;
@@ -149,6 +170,15 @@ public class PlayerHealth : MonoBehaviour
             losePanel.SetActive(false);
 
         Cursor.visible = false;
+
+        // Plays resurrect audio clip
+        if (resurrectAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(resurrectAudioClip, transform, 1f);
+
+        }
+
     }
 
     private void SpawnTrash()

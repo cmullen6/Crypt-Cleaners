@@ -11,6 +11,10 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject itemsPanel;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip buttonClickAudioClip;
+    [SerializeField] private AudioClip upgradeAudioClip;
+
 
     private bool paused = false;
 
@@ -85,6 +89,32 @@ public class UIManager : MonoBehaviour
 
     // BUTTONS FOR MENUS & PANEL INTERACTIONS
     // ---------------------------------------
+
+    // On button click, calls audio clip
+    public void ButtonClickAudio()
+    {
+
+        if (buttonClickAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(buttonClickAudioClip, transform, 1f);
+
+        }
+
+    }
+
+    // On button click, calls upgrade audio clip
+    public void UpgradeAudio()
+    {
+
+        if (upgradeAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(upgradeAudioClip, transform, 1f);
+
+        }
+
+    }
 
     // Unpauses game and turns off pause panel
     public void Unpause()

@@ -16,6 +16,9 @@ public class ProjectileSpawner : MonoBehaviour
     [SerializeField] private float attackInterval = 2.0f; // Make sure to have it at the very least match the duration of pattern.
                                                           // Any less will result in more than one of the same pattern in that duration
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip[] enemyAudioClips;
+
     private Coroutine activeSpiralRoutine; // Safety check to prevent multiple routines
 
     private void Start()
@@ -37,6 +40,15 @@ public class ProjectileSpawner : MonoBehaviour
 
     private IEnumerator AutomatedSequenceRoutine()
     {
+
+        // Plays enemy attack audio clip
+        if (enemyAudioClips != null)
+        {
+
+            AudioManager.instance.RandomSoundFXPlay(enemyAudioClips, transform, 1f);
+
+        }
+
         yield return new WaitForSeconds(0.5f); // Initial startup delay
 
         while (true)

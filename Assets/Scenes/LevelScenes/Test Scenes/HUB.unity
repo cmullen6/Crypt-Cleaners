@@ -851,6 +851,8 @@ MonoBehaviour:
   randomizeReward: 1
   lockedVisual: {fileID: 202727853245542585, guid: 03a17c28982db7142bd16cdeca545a2e, type: 3}
   unlockedVisual: {fileID: 4804116317740944527, guid: 1ec463fc7b3cff744a3f58efc1b02cda, type: 3}
+  doorOpenAudioClip: {fileID: 0}
+  doorCloseAudioClip: {fileID: 0}
 --- !u!212 &368689805
 SpriteRenderer:
   serializedVersion: 3
@@ -4382,6 +4384,7 @@ MonoBehaviour:
   firePoint: {fileID: 0}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips: []
 --- !u!1 &1481895927
 GameObject:
   m_ObjectHideFlags: 0
@@ -4415,6 +4418,8 @@ MonoBehaviour:
   controlsPanel: {fileID: 190627149}
   settingsPanel: {fileID: 1186919512}
   itemsPanel: {fileID: 1950599386}
+  buttonClickAudioClip: {fileID: 0}
+  upgradeAudioClip: {fileID: 0}
 --- !u!4 &1481895929
 Transform:
   m_ObjectHideFlags: 0
@@ -6528,7 +6533,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 4940377783145367922, guid: ff1c93a6afa873b4496c19d4ec43287c, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 5eed0011a83ac0c408a8459d4f969dbd, type: 3}
+  m_Resource: {fileID: 8300000, guid: 6b36933970784974ea0dc6bd55939fbc, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.032
   m_Pitch: 1

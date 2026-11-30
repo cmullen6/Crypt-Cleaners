@@ -17,6 +17,10 @@ public class CleaningSpot : MonoBehaviour
     [Header("Clean Effect")]
     [SerializeField] private ParticleSystem sparklePrefab;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip dingAudioClip;
+    [SerializeField] private AudioClip trashCleanAudioClip;
+
     [Header("Progress Bar")]
     [SerializeField] private Slider progressBar;
 
@@ -97,6 +101,19 @@ public class CleaningSpot : MonoBehaviour
     {
         if (progressBar != null)
             progressBar.value = Progress01;
+
+        // Plays trash audio clip once cleaning is at 50%
+        if (cleaningProgress == 0.5f)
+        {
+
+            if (trashCleanAudioClip != null)
+            {
+
+                AudioManager.instance.SoundFXPlay(trashCleanAudioClip, transform, 1f);
+
+            }
+
+        }
     }
 
     private void CompleteCleaning()
@@ -110,6 +127,14 @@ public class CleaningSpot : MonoBehaviour
             spriteRenderer.sprite = cleanSprite;
 
         PlaySparkleEffect();
+
+        // Plays ding sound effect
+        if (dingAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(dingAudioClip, transform, 1f);
+
+        }
 
         // Generate randomized resource rewards.
         DropResources();

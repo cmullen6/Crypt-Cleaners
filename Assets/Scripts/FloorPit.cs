@@ -7,6 +7,9 @@ public class FloorPit : MonoBehaviour
     [SerializeField] private float recordInterval = 0.1f;
     [SerializeField] private float respawnDelay = 0.2f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip playerFallingAudioClip;
+
     private Transform playerTransform;
     private Collider2D playerFeetCollider;
     private Rigidbody2D playerRb;
@@ -71,6 +74,14 @@ public class FloorPit : MonoBehaviour
     private IEnumerator RespawnRoutine()
     {
         isFalling = true;
+
+        // Plays falling audio
+        if (playerFallingAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(playerFallingAudioClip, transform, 1f);
+
+        }
 
         // Disable movement controls immediately
         if (playerController != null)

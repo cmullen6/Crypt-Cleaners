@@ -8,6 +8,9 @@ public class MainMenuManager : MonoBehaviour
     [SerializeField] private GameObject controlsPanel;
     [SerializeField] private GameObject settingsPanel;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip buttonClickAudioClip;
+
     private void Start()
     {
 
@@ -20,6 +23,19 @@ public class MainMenuManager : MonoBehaviour
 
     // BUTTONS FOR MENUS & PANEL INTERACTIONS
     // ---------------------------------------
+
+    // On button click, calls audio clip
+    public void ButtonClickAudio()
+    {
+
+        if (buttonClickAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(buttonClickAudioClip, transform, 1f);
+
+        }
+
+    }
 
     // On button click, starts the game
     public void StartGame()

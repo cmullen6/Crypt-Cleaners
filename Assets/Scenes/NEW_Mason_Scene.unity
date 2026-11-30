@@ -4797,6 +4797,7 @@ MonoBehaviour:
   fallDamage: 1
   recordInterval: 0.4
   respawnDelay: 0.7
+  playerFallingAudioClip: {fileID: 0}
 --- !u!212 &203552490
 SpriteRenderer:
   serializedVersion: 3
@@ -7066,6 +7067,7 @@ MonoBehaviour:
   fallDamage: 1
   recordInterval: 0.4
   respawnDelay: 0.7
+  playerFallingAudioClip: {fileID: 0}
 --- !u!212 &621082901
 SpriteRenderer:
   serializedVersion: 3
@@ -9281,6 +9283,8 @@ MonoBehaviour:
   controlsPanel: {fileID: 11659156}
   settingsPanel: {fileID: 1452683156}
   itemsPanel: {fileID: 92164635}
+  buttonClickAudioClip: {fileID: 0}
+  upgradeAudioClip: {fileID: 0}
 --- !u!4 &1063071394
 Transform:
   m_ObjectHideFlags: 0
@@ -11137,6 +11141,8 @@ MonoBehaviour:
   randomizeReward: 1
   lockedVisual: {fileID: 0}
   unlockedVisual: {fileID: 0}
+  doorOpenAudioClip: {fileID: 0}
+  doorCloseAudioClip: {fileID: 0}
 --- !u!212 &1391101177
 SpriteRenderer:
   serializedVersion: 3

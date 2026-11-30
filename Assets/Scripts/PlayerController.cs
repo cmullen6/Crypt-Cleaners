@@ -19,6 +19,9 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Animator animator;
     [SerializeField] private SpriteFlasher spriteFlasher;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip[] playerDodgeAudioClips;
+
     [Header("Dodge")]
     [SerializeField] private float dodgeSpeed = 12f;
     [SerializeField] private float dodgeDuration = 0.2f;
@@ -85,6 +88,16 @@ public class PlayerController : MonoBehaviour
 
         if (isDodging)
         {
+
+            // Plays dodge audio clip
+            if (playerDodgeAudioClips != null)
+            {
+
+                AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
+
+            }
+
+
             dodgeTimer -= Time.deltaTime;
 
             if (dodgeTimer <= 0f)
@@ -225,7 +238,6 @@ public class PlayerController : MonoBehaviour
             spriteFlasher.FlashWhite(iFramesDuration);
     }
 
-    // Very simple and is now working... again... if you want to make it less simple then you can fix it if it breaks... again :)
     private void UpdateCooldownUI()
     {
         if (cooldownImage == null)
@@ -236,11 +248,6 @@ public class PlayerController : MonoBehaviour
 
         cooldownImage.CrossFadeColor(Color.white, dodgeCooldownTimer, false, true);
 
-        
-        // Old code
-        //cooldownImage.fillAmount = dodgeCooldown <= 0f
-         //   ? 1f
-          //  : 1f - Mathf.Clamp01(dodgeCooldownTimer / dodgeCooldown);
     }
 
     public void TriggerDamageInvulnerability(float duration = -1f)

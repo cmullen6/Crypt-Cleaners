@@ -21,6 +21,10 @@ public class ExitDoor : MonoBehaviour
     [SerializeField] private GameObject lockedVisual;
     [SerializeField] private GameObject unlockedVisual;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip doorOpenAudioClip;
+    [SerializeField] private AudioClip doorCloseAudioClip;
+
     private bool hasExited;
 
     private void Start()
@@ -56,10 +60,34 @@ public class ExitDoor : MonoBehaviour
             CleaningManager.Instance.RoomComplete;
 
         if (lockedVisual != null)
+        {
+
             lockedVisual.SetActive(!unlocked);
 
+            // Plays door close audio
+            if (doorCloseAudioClip != null)
+            {
+
+                AudioManager.instance.SoundFXPlay(doorCloseAudioClip, transform, 1f);
+
+            }
+
+        }
+
         if (unlockedVisual != null)
+        {
+
             unlockedVisual.SetActive(unlocked);
+
+            // Plays door open audio
+            if (doorOpenAudioClip != null)
+            {
+
+                AudioManager.instance.SoundFXPlay(doorOpenAudioClip, transform, 1f);
+
+            }
+
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -95,4 +123,3 @@ public class ExitDoor : MonoBehaviour
         SceneManager.LoadScene(nextSceneName);
     }
 }
-
