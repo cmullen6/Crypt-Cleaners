@@ -85,12 +85,12 @@ public class PlayerHealth : MonoBehaviour
         currentHealth = Mathf.Max(0, currentHealth - damage);
 
         // Plays damage audio clip
-        if (playerDamageAudioClips != null)
-        {
+        //if (playerDamageAudioClips != null)
+        //{
 
-            AudioManager.instance.RandomSoundFXPlay(playerDamageAudioClips, transform, 1f);
+           // AudioManager.instance.RandomSoundFXPlay(playerDamageAudioClips, transform, 1f);
 
-        }
+       // }
 
         if (currentHealth <= 0)
         {
@@ -111,12 +111,12 @@ public class PlayerHealth : MonoBehaviour
             return;
 
         // Plays death audio clip
-        if (playerDeathAudioClip != null)
-        {
+       // if (playerDeathAudioClip != null)
+        //{
 
-            AudioManager.instance.SoundFXPlay(playerDeathAudioClip, transform, 1f);
+           // AudioManager.instance.SoundFXPlay(playerDeathAudioClip, transform, 1f);
 
-        }
+       // }
 
         deathSequenceStarted = true;
         isDead = true;
@@ -172,12 +172,12 @@ public class PlayerHealth : MonoBehaviour
         Cursor.visible = false;
 
         // Plays resurrect audio clip
-        if (resurrectAudioClip != null)
-        {
+        //if (resurrectAudioClip != null)
+        //{
 
-            AudioManager.instance.SoundFXPlay(resurrectAudioClip, transform, 1f);
+           // AudioManager.instance.SoundFXPlay(resurrectAudioClip, transform, 1f);
 
-        }
+        //}
 
     }
 

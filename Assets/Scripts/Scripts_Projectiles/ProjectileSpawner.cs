@@ -49,7 +49,7 @@ public class ProjectileSpawner : MonoBehaviour
 
         }
 
-        yield return new WaitForSeconds(0.5f); // Initial startup delay
+            yield return new WaitForSeconds(0.5f); // Initial startup delay
 
         while (true)
         {

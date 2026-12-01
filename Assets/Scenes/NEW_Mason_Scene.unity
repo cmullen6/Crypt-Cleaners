@@ -4797,7 +4797,7 @@ MonoBehaviour:
   fallDamage: 1
   recordInterval: 0.4
   respawnDelay: 0.7
-  playerFallingAudioClip: {fileID: 0}
+  playerFallingAudioClip: {fileID: 8300000, guid: 871a6706ae082a6448447e590bf12ffb, type: 3}
 --- !u!212 &203552490
 SpriteRenderer:
   serializedVersion: 3
@@ -6229,6 +6229,10 @@ PrefabInstance:
       propertyPath: cleaningRequired
       value: 40
       objectReference: {fileID: 0}
+    - target: {fileID: 1266229571411999779, guid: fdb42ff069d3edc4cb14d1ee1d9dd767, type: 3}
+      propertyPath: trashCleanAudioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: eb052cca475557b47a06eb0bbdcc7b6c, type: 3}
     - target: {fileID: 3648651094384953174, guid: fdb42ff069d3edc4cb14d1ee1d9dd767, type: 3}
       propertyPath: m_Name
       value: Trash (1)
@@ -7067,7 +7071,7 @@ MonoBehaviour:
   fallDamage: 1
   recordInterval: 0.4
   respawnDelay: 0.7
-  playerFallingAudioClip: {fileID: 0}
+  playerFallingAudioClip: {fileID: 8300000, guid: 871a6706ae082a6448447e590bf12ffb, type: 3}
 --- !u!212 &621082901
 SpriteRenderer:
   serializedVersion: 3
@@ -7370,6 +7374,14 @@ PrefabInstance:
       propertyPath: resurrectText
       value: 
       objectReference: {fileID: 77860108}
+    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: playerDamageAudioClips.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: 'playerDamageAudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: e4fa348df5173e349bfefb7933b23f3e, type: 3}
     - target: {fileID: 3393782586800000764, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.07749796
@@ -9283,8 +9295,8 @@ MonoBehaviour:
   controlsPanel: {fileID: 11659156}
   settingsPanel: {fileID: 1452683156}
   itemsPanel: {fileID: 92164635}
-  buttonClickAudioClip: {fileID: 0}
-  upgradeAudioClip: {fileID: 0}
+  buttonClickAudioClip: {fileID: 8300000, guid: c06a3bdb64dd43e4094095373bb2d080, type: 3}
+  upgradeAudioClip: {fileID: 8300000, guid: b47774af56039c5448c4ce1d4bbaacdb, type: 3}
 --- !u!4 &1063071394
 Transform:
   m_ObjectHideFlags: 0
@@ -9369,9 +9381,45 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: enemyAudioClips.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
       propertyPath: patternSequence.Array.size
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 86b83c1e9c18e1447b8c59e4d02afebb, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: e7ceb2a6a4114c24a990f99b9e659ed2, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: e4fa348df5173e349bfefb7933b23f3e, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 940b503964e8b384ab9948748f4c2ed3, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: e6a4d4e7df792dd428790135165ff7e4, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[5]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 93abebdb91bba3640870a3ba7e62c93f, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[6]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 13a628b9811ba7149a828c1f0fbf4636, type: 3}
+    - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
+      propertyPath: 'enemyAudioClips.Array.data[7]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7fb9892abf583cd47b39e16769037364, type: 3}
     - target: {fileID: 618777772408107107, guid: 31ebfa7c924ee504c894e29ff98a5d1b, type: 3}
       propertyPath: 'patternSequence.Array.data[0]'
       value: 
@@ -9738,6 +9786,7 @@ GameObject:
   - component: {fileID: 1152830744}
   - component: {fileID: 1152830743}
   - component: {fileID: 1152830742}
+  - component: {fileID: 1152830745}
   m_Layer: 5
   m_Name: Controls Button
   m_TagString: Untagged
@@ -9811,6 +9860,18 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 1063071393}
         m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1063071393}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
         m_MethodName: Controls
         m_Mode: 1
         m_Arguments:
@@ -9859,6 +9920,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1152830740}
   m_CullTransparentMesh: 1
+--- !u!114 &1152830745
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152830740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: dfbaf6e9c93bd874a85892aeaf8d6c29, type: 3}
 --- !u!1 &1179339313
 GameObject:
   m_ObjectHideFlags: 0
@@ -11755,6 +11829,7 @@ GameObject:
   - component: {fileID: 1565476363}
   - component: {fileID: 1565476362}
   - component: {fileID: 1565476361}
+  - component: {fileID: 1565476364}
   m_Layer: 5
   m_Name: Settings Button
   m_TagString: Untagged
@@ -11838,6 +11913,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1063071393}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1565476362
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11876,6 +11963,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1565476359}
   m_CullTransparentMesh: 1
+--- !u!114 &1565476364
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1565476359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: dfbaf6e9c93bd874a85892aeaf8d6c29, type: 3}
 --- !u!1 &1583452766
 GameObject:
   m_ObjectHideFlags: 0
