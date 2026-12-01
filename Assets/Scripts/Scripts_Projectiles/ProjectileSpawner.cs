@@ -40,17 +40,6 @@ public class ProjectileSpawner : MonoBehaviour
 
     private IEnumerator AutomatedSequenceRoutine()
     {
-
-        // Plays enemy attack audio clip
-        if (enemyAudioClips != null)
-        {
-
-            AudioManager.instance.RandomSoundFXPlay(enemyAudioClips, transform, 1f);
-
-        }
-
-            yield return new WaitForSeconds(0.5f); // Initial startup delay
-
         while (true)
         {
             BulletPatternData currentPatternData = patternSequence[currentPatternIndex];
@@ -65,6 +54,19 @@ public class ProjectileSpawner : MonoBehaviour
 
             yield return new WaitForSeconds(attackInterval);
         }
+
+
+        // Plays enemy attack audio clip
+        if (enemyAudioClips != null)
+        {
+
+            AudioManager.instance.RandomSoundFXPlay(enemyAudioClips, transform, 1f);
+
+        }
+
+            yield return new WaitForSeconds(0.5f); // Initial startup delay
+
+        
     }
 
     public void ExecuteAttack(BulletPatternData patternData)
