@@ -825,6 +825,7 @@ MonoBehaviour:
   firePoint: {fileID: 1752826795}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 1
+  enemyAudioClips: []
 --- !u!1 &35925732
 GameObject:
   m_ObjectHideFlags: 0
@@ -6762,6 +6763,7 @@ MonoBehaviour:
   firePoint: {fileID: 2113451182}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 1
+  enemyAudioClips: []
 --- !u!1 &333271756
 GameObject:
   m_ObjectHideFlags: 0
@@ -11056,6 +11058,7 @@ MonoBehaviour:
   firePoint: {fileID: 1864460099}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips: []
 --- !u!212 &547412062
 SpriteRenderer:
   serializedVersion: 3
@@ -12315,6 +12318,7 @@ MonoBehaviour:
   firePoint: {fileID: 1235090704}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
+  enemyAudioClips: []
 --- !u!212 &633744727
 SpriteRenderer:
   serializedVersion: 3
@@ -12745,6 +12749,7 @@ MonoBehaviour:
   firePoint: {fileID: 1847176896}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips: []
 --- !u!212 &662548310
 SpriteRenderer:
   serializedVersion: 3
@@ -19576,6 +19581,8 @@ MonoBehaviour:
   randomizeReward: 1
   lockedVisual: {fileID: 0}
   unlockedVisual: {fileID: 0}
+  doorOpenAudioClip: {fileID: 0}
+  doorCloseAudioClip: {fileID: 0}
 --- !u!212 &868036908
 SpriteRenderer:
   serializedVersion: 3
@@ -19769,6 +19776,7 @@ MonoBehaviour:
   firePoint: {fileID: 547418859}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
+  enemyAudioClips: []
 --- !u!212 &874915653
 SpriteRenderer:
   serializedVersion: 3
@@ -25836,6 +25844,8 @@ MonoBehaviour:
   controlsPanel: {fileID: 834979680}
   settingsPanel: {fileID: 834979679}
   itemsPanel: {fileID: 834979681}
+  buttonClickAudioClip: {fileID: 0}
+  upgradeAudioClip: {fileID: 0}
 --- !u!1 &1144468166
 GameObject:
   m_ObjectHideFlags: 0
@@ -29309,6 +29319,7 @@ MonoBehaviour:
   firePoint: {fileID: 1957230961}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips: []
 --- !u!212 &1341944100
 SpriteRenderer:
   serializedVersion: 3
@@ -36331,6 +36342,14 @@ PrefabInstance:
       propertyPath: 'gooSurfaces.Array.data[8]'
       value: 
       objectReference: {fileID: 2134305787}
+    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: 'gooSurfaces.Array.data[9]'
+      value: 
+      objectReference: {fileID: 2134305787}
+    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: 'gooSurfaces.Array.data[10]'
+      value: 
+      objectReference: {fileID: 2134305787}
     - target: {fileID: 3916632240326318327, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: m_Name
       value: Player
@@ -38160,6 +38179,7 @@ MonoBehaviour:
   firePoint: {fileID: 1543939989}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
+  enemyAudioClips: []
 --- !u!212 &1763029529
 SpriteRenderer:
   serializedVersion: 3
