@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.Audio;
 
 public class CleaningMopController : MonoBehaviour
 {
@@ -22,6 +23,9 @@ public class CleaningMopController : MonoBehaviour
     [Header("Animation")]
     [Tooltip("Animator bool parameter used to control the cleaning animation.")]
     [SerializeField] private string cleaningParameter = "IsCleaning";
+
+    [Header("Mixer")]
+    [SerializeField] private AudioMixer mainMixer;
 
     private int cleaningParameterHash;
     private bool isCleaning;
@@ -81,6 +85,9 @@ public class CleaningMopController : MonoBehaviour
         {
             StopCleaning();
         }
+
+        UpdateAudio();
+
     }
 
     private void StartCleaning()
@@ -162,6 +169,41 @@ public class CleaningMopController : MonoBehaviour
             mopVisual.rotation =
                 Quaternion.Euler(0f, 0f, angle + rotationOffset);
         }
+    }
+
+    private void UpdateAudio()
+    {
+
+        if (mainMixer == null)
+            return;
+        
+        if (isCleaning)
+        {
+
+            UnmuteCleaning(1f);
+
+        }
+        else if (!isCleaning)
+        {
+
+            MuteCleaning(0f);
+
+        }
+
+    }
+
+    private void MuteCleaning(float volume)
+    {
+
+        mainMixer.SetFloat("GooVolume", Mathf.Log10(volume) * 20f);
+
+    }
+
+    private void UnmuteCleaning(float volume)
+    {
+
+        mainMixer.SetFloat("GooVolume", Mathf.Log10(volume) * 20f);
+
     }
 
     private void OnDisable()

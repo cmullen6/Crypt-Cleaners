@@ -24,6 +24,8 @@ public class ExitDoor : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioClip doorOpenAudioClip;
     [SerializeField] private AudioClip doorCloseAudioClip;
+    [SerializeField] private AudioClip enterDoorAudioClip;
+
 
     private bool hasExited;
 
@@ -121,5 +123,15 @@ public class ExitDoor : MonoBehaviour
         hasExited = true;
 
         SceneManager.LoadScene(nextSceneName);
+
+
+        // Plays door enter audio
+        if (enterDoorAudioClip != null)
+        {
+
+            AudioManager.instance.SoundFXPlay(enterDoorAudioClip, transform, 1f);
+
+        }
+
     }
 }

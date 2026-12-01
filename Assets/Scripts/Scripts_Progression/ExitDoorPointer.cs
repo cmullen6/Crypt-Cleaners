@@ -1,5 +1,7 @@
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 
 public class ExitDoorPointer : MonoBehaviour
@@ -19,7 +21,7 @@ public class ExitDoorPointer : MonoBehaviour
     private float flashTimer;
     private bool flashState = true;
     private bool loggedMissingDoor;
-
+    private int currentScene;
 
     private void Awake()
     {
@@ -57,7 +59,7 @@ public class ExitDoorPointer : MonoBehaviour
 
     private void UpdateRoomCleanedFlash(bool roomComplete)
     {
-        if (roomCleanedText == null)
+        if (roomCleanedText == null || currentScene == 1)
             return;
 
         if (!roomComplete)
@@ -85,6 +87,9 @@ public class ExitDoorPointer : MonoBehaviour
 
     private void Update()
     {
+
+        currentScene = SceneManager.GetActiveScene().buildIndex;
+
         bool roomComplete =
             CleaningManager.Instance != null &&
             CleaningManager.Instance.RoomComplete;

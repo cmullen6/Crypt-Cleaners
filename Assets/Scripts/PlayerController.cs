@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -22,6 +23,9 @@ public class PlayerController : MonoBehaviour
     [Header("Audio")]
     [SerializeField] private AudioClip[] playerDodgeAudioClips;
 
+    [Header("Mixer")]
+    [SerializeField] private AudioMixer mainMixer;
+
     [Header("Dodge")]
     [SerializeField] private float dodgeSpeed = 12f;
     [SerializeField] private float dodgeDuration = 0.2f;
@@ -43,6 +47,7 @@ public class PlayerController : MonoBehaviour
 
     private bool isDodging;
     private bool cooldownRoutineRunning;
+    private bool isWalking;
 
     public bool IsDodging => isDodging;
     public bool IsInvincible => iFramesTimer > 0f;
@@ -97,6 +102,7 @@ public class PlayerController : MonoBehaviour
         }
 
         UpdateAnimation();
+        UpdateAudio();
 
     }
 
@@ -193,6 +199,54 @@ public class PlayerController : MonoBehaviour
         animator.SetBool("IsDodging", isDodging);
     }
 
+    private void UpdateAudio()
+    {
+
+        if (mainMixer == null)
+            return;
+
+        if (moveInput.sqrMagnitude > 0.001f)
+        {
+
+            isWalking = true;
+
+        }
+        else
+        {
+
+            isWalking = false;
+
+        }
+        
+        if (isWalking)
+        {
+
+            UnmuteWalking(1f);
+
+        }
+        else if (!isWalking)
+        {
+
+            MuteWalking(0f);
+
+        }
+
+    }
+
+    private void MuteWalking(float volume)
+    {
+
+        mainMixer.SetFloat("WalkingVolume", Mathf.Log10(volume) * 20f);
+
+    }
+
+    private void UnmuteWalking(float volume)
+    {
+
+        mainMixer.SetFloat("WalkingVolume", Mathf.Log10(volume) * 20f);
+
+    }
+
     private Vector2 GetEightDirection(Vector2 direction)
     {
         if (direction.sqrMagnitude < 0.001f)
@@ -216,12 +270,12 @@ public class PlayerController : MonoBehaviour
             return;
 
         // Plays dodge audio clip
-        if (playerDodgeAudioClips != null)
-        {
+       // if (playerDodgeAudioClips != null)
+       // {
 
-            AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
+            //AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
 
-        }
+        //}
 
         dodgeDirection = moveInput.sqrMagnitude > 0.01f
             ? moveInput.normalized

@@ -103,7 +103,7 @@ public class CleaningSpot : MonoBehaviour
             progressBar.value = Progress01;
 
         // Plays trash audio clip once cleaning is at 50%
-        if (cleaningProgress == 0.5f)
+        if (cleaningProgress >= 0.2f && cleaningProgress <= 0.3f)
         {
 
             if (trashCleanAudioClip != null)

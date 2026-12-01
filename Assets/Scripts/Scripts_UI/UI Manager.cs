@@ -151,6 +151,8 @@ public class UIManager : MonoBehaviour
 
         SceneManager.LoadScene(1);
 
+        Time.timeScale = 1f;
+
     }
 
     // On button click, opens settings panel
