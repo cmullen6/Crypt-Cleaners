@@ -89,19 +89,11 @@ public class PlayerController : MonoBehaviour
         if (isDodging)
         {
 
-            // Plays dodge audio clip
-            if (playerDodgeAudioClips != null)
-            {
-
-                AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
-
-            }
-
-
             dodgeTimer -= Time.deltaTime;
 
             if (dodgeTimer <= 0f)
                 isDodging = false;
+
         }
 
         UpdateAnimation();
@@ -222,6 +214,14 @@ public class PlayerController : MonoBehaviour
     {
         if (isDodging || dodgeCooldownTimer > 0f)
             return;
+
+        // Plays dodge audio clip
+        if (playerDodgeAudioClips != null)
+        {
+
+            AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
+
+        }
 
         dodgeDirection = moveInput.sqrMagnitude > 0.01f
             ? moveInput.normalized

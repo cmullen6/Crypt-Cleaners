@@ -7350,6 +7350,14 @@ PrefabInstance:
       propertyPath: cooldownImage
       value: 
       objectReference: {fileID: 2076556810}
+    - target: {fileID: 1590079787921394740, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: playerDodgeAudioClips.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1590079787921394740, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: 'playerDodgeAudioClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: dfbaf6e9c93bd874a85892aeaf8d6c29, type: 3}
     - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: camera
       value: 
