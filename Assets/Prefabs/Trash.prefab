@@ -231,7 +231,12 @@ MonoBehaviour:
   maxResourceTypes: 2
   rewardDestination: 1
   dropRadius: 0.5
-  possibleDrops: []
+  possibleDrops:
+  - enabled: 1
+    resourceType: 0
+    pickupPrefab: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    minimumAmount: 1
+    maximumAmount: 2
 --- !u!1 &4555637624256618939
 GameObject:
   m_ObjectHideFlags: 0
