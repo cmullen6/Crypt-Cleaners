@@ -20,8 +20,6 @@ public class AudioManager : MonoBehaviour
 
     }
 
-
-
     // 1 is full volume, use to call sound effects in individual scripts
 
     //[Header("Audio")]

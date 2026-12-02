@@ -48,7 +48,7 @@ public class UIManager : MonoBehaviour
 
 
                 Time.timeScale = 0f;
-
+           
 
             }
             else if (paused)
