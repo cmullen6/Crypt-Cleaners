@@ -8674,7 +8674,9 @@ MonoBehaviour:
   firePoint: {fileID: 280618968}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 5
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &385544720
 GameObject:
   m_ObjectHideFlags: 0
@@ -26546,7 +26548,9 @@ MonoBehaviour:
   firePoint: {fileID: 641534815}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 5
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &930250577
 GameObject:
   m_ObjectHideFlags: 0
@@ -31650,10 +31654,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 342000325}
     m_Modifications:
-    - target: {fileID: 6398096690710346088, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4109517645267226905, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.06
@@ -31715,6 +31715,10 @@ PrefabInstance:
       value: BookRightFin (1)
       objectReference: {fileID: 0}
     - target: {fileID: 8408797281804057759, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6398096690710346088, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
@@ -32486,7 +32490,9 @@ MonoBehaviour:
   firePoint: {fileID: 695947376}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &1149899289
 GameObject:
   m_ObjectHideFlags: 0
@@ -38723,7 +38729,9 @@ MonoBehaviour:
   firePoint: {fileID: 646903219}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 5
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1001 &1411119151
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -39199,34 +39207,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 342000325}
     m_Modifications:
-    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_TargetGraphic
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 2800000, guid: be7c956f8121add42b23cbdc02d10d3a, type: 3}
-    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UnityEngine.Texture2D, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 6398096690710346088, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4109517645267226905, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.06
@@ -39288,6 +39268,34 @@ PrefabInstance:
       value: BookRightFin
       objectReference: {fileID: 0}
     - target: {fileID: 8408797281804057759, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
+      propertyPath: m_TargetGraphic
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2800000, guid: be7c956f8121add42b23cbdc02d10d3a, type: 3}
+    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4030424384258315679, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.Texture2D, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6398096690710346088, guid: 343eb7aed9ecf4142830ad27fa8063c2, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
@@ -45899,7 +45907,10 @@ MonoBehaviour:
   firePoint: {fileID: 1113017758}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1745126305
 SpriteRenderer:
   serializedVersion: 3

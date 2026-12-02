@@ -20874,7 +20874,9 @@ MonoBehaviour:
   firePoint: {fileID: 1402015789}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 1
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &1174907376
 GameObject:
   m_ObjectHideFlags: 0
@@ -22836,7 +22838,10 @@ MonoBehaviour:
   firePoint: {fileID: 1072479227}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1345725895
 SpriteRenderer:
   serializedVersion: 3
@@ -33420,7 +33425,10 @@ MonoBehaviour:
   firePoint: {fileID: 335576681}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1956813797
 SpriteRenderer:
   serializedVersion: 3

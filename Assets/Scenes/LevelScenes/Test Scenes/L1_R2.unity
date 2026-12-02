@@ -16116,7 +16116,9 @@ MonoBehaviour:
   firePoint: {fileID: 439283402}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 1
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &1199758376
 GameObject:
   m_ObjectHideFlags: 0
@@ -20676,7 +20678,9 @@ MonoBehaviour:
   firePoint: {fileID: 542938940}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 1
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &1593167380
 GameObject:
   m_ObjectHideFlags: 0

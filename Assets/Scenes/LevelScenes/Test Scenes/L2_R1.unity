@@ -1935,6 +1935,10 @@ MonoBehaviour:
   firePoint: {fileID: 1095367610}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &114924196
 SpriteRenderer:
   serializedVersion: 3
@@ -3073,6 +3077,9 @@ MonoBehaviour:
   firePoint: {fileID: 1096782909}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 5
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!1 &148028898
 GameObject:
   m_ObjectHideFlags: 0
@@ -12706,6 +12713,10 @@ MonoBehaviour:
   firePoint: {fileID: 346115032}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
+  enemyAudioClips:
+  - {fileID: 8300000, guid: ec99870bcb70bf94a9379f7d8f3be32a, type: 3}
+  - {fileID: 8300000, guid: 93aadcdb7b3918d4693290610d51b39a, type: 3}
+  - {fileID: 8300000, guid: 5b4de2a200a643e43a2908547acd4cf2, type: 3}
 --- !u!212 &652224957
 SpriteRenderer:
   serializedVersion: 3
@@ -14363,6 +14374,10 @@ MonoBehaviour:
   firePoint: {fileID: 1284982502}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &703812635
 SpriteRenderer:
   serializedVersion: 3
@@ -15574,6 +15589,9 @@ MonoBehaviour:
   trash: {fileID: 3648651094384953174, guid: fdb42ff069d3edc4cb14d1ee1d9dd767, type: 3}
   respawnButton: {fileID: 0}
   hurtHitstop: 0.08
+  playerDamageAudioClips: []
+  playerDeathAudioClip: {fileID: 0}
+  resurrectAudioClip: {fileID: 0}
 --- !u!114 &750327779
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15593,6 +15611,8 @@ MonoBehaviour:
   limitAimRadius: 1
   animator: {fileID: 0}
   spriteFlasher: {fileID: 0}
+  playerDodgeAudioClips: []
+  mainMixer: {fileID: 0}
   dodgeSpeed: 12
   dodgeDuration: 0.2
   iFramesDuration: 0.9
@@ -20211,6 +20231,10 @@ MonoBehaviour:
   firePoint: {fileID: 562850481}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &889600610
 SpriteRenderer:
   serializedVersion: 3
@@ -20717,6 +20741,8 @@ MonoBehaviour:
   controlsPanel: {fileID: 0}
   settingsPanel: {fileID: 0}
   itemsPanel: {fileID: 0}
+  buttonClickAudioClip: {fileID: 0}
+  upgradeAudioClip: {fileID: 0}
 --- !u!4 &902847201
 Transform:
   m_ObjectHideFlags: 0
@@ -22472,6 +22498,10 @@ MonoBehaviour:
   firePoint: {fileID: 1571109816}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &992538560
 SpriteRenderer:
   serializedVersion: 3
@@ -23500,6 +23530,10 @@ MonoBehaviour:
   firePoint: {fileID: 1954650617}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1057180271
 SpriteRenderer:
   serializedVersion: 3
@@ -24555,6 +24589,9 @@ MonoBehaviour:
   randomizeReward: 1
   lockedVisual: {fileID: 0}
   unlockedVisual: {fileID: 0}
+  doorOpenAudioClip: {fileID: 0}
+  doorCloseAudioClip: {fileID: 0}
+  enterDoorAudioClip: {fileID: 0}
 --- !u!212 &1089316093
 SpriteRenderer:
   serializedVersion: 3
@@ -27550,6 +27587,7 @@ MonoBehaviour:
   firePoint: {fileID: 0}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips: []
 --- !u!1 &1209629180
 GameObject:
   m_ObjectHideFlags: 0
@@ -29528,6 +29566,10 @@ MonoBehaviour:
   firePoint: {fileID: 1050819217}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1290257425
 SpriteRenderer:
   serializedVersion: 3
@@ -29919,6 +29961,10 @@ MonoBehaviour:
   firePoint: {fileID: 40956237}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1315812882
 SpriteRenderer:
   serializedVersion: 3
@@ -38291,6 +38337,10 @@ MonoBehaviour:
   firePoint: {fileID: 159360291}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
+  enemyAudioClips:
+  - {fileID: 8300000, guid: ec99870bcb70bf94a9379f7d8f3be32a, type: 3}
+  - {fileID: 8300000, guid: 93aadcdb7b3918d4693290610d51b39a, type: 3}
+  - {fileID: 8300000, guid: 5b4de2a200a643e43a2908547acd4cf2, type: 3}
 --- !u!212 &1544592999
 SpriteRenderer:
   serializedVersion: 3
@@ -38557,6 +38607,10 @@ MonoBehaviour:
   firePoint: {fileID: 332912330}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1566731227
 SpriteRenderer:
   serializedVersion: 3
@@ -40399,6 +40453,10 @@ MonoBehaviour:
   firePoint: {fileID: 491102851}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1613982196
 SpriteRenderer:
   serializedVersion: 3
@@ -41379,6 +41437,9 @@ MonoBehaviour:
   firePoint: {fileID: 588304761}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 5
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!4 &1640961691 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2552159689601542306, guid: 809d6c73de84143478891be661984713, type: 3}
@@ -44309,6 +44370,10 @@ MonoBehaviour:
   firePoint: {fileID: 640223924}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1782224794
 SpriteRenderer:
   serializedVersion: 3
@@ -46074,6 +46139,10 @@ MonoBehaviour:
   firePoint: {fileID: 423934434}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  enemyAudioClips:
+  - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
+  - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
+  - {fileID: 8300000, guid: c2aff98f82ce53c4387500c22f3db6fa, type: 3}
 --- !u!212 &1867059468
 SpriteRenderer:
   serializedVersion: 3
@@ -48892,8 +48961,28 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -3.598999
       objectReference: {fileID: 0}
+    - target: {fileID: 6791776582804581846, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6791776582804581846, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6791776582804581846, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8159840653197909123, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8159840653197909123, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8159840653197909123, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+      propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
