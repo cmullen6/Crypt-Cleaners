@@ -11,11 +11,11 @@ public class PlayerHealth : MonoBehaviour
 
     [Header("Respawn")]
     [SerializeField] private float respawnDelay = 1f;
-    [SerializeField] private int resurrectMe = 3;
-    [SerializeField] private TextMeshProUGUI resurrectText;
+    //[SerializeField] private int resurrectMe = 3;
+   // [SerializeField] private TextMeshProUGUI resurrectText;
     [SerializeField] private GameObject losePanel;
     [SerializeField] private GameObject trash;
-    [SerializeField] private Button respawnButton;
+    //[SerializeField] private Button respawnButton;
 
     [Header("Hitstop")]
     [SerializeField] private float hurtHitstop = 0.08f;
@@ -62,12 +62,13 @@ public class PlayerHealth : MonoBehaviour
         
         if (currentHealth <= 0f)
         {
-
+            /*
             if (resurrectMe <= 0f)
                 respawnButton.interactable = false;
 
             if (resurrectText != null)
                 resurrectText.text = "Resurrections Left: " + resurrectMe;
+            */
 
             if (losePanel != null)
                 losePanel.SetActive(true);
@@ -132,12 +133,14 @@ public class PlayerHealth : MonoBehaviour
 
     public void Resurrect()
     {
+        /*
         if (!deathSequenceStarted || resurrectMe <= 0)
             return;
 
         respawnButton.interactable = false;
 
         resurrectMe--;
+        */
 
         Time.timeScale = 1f;
 
@@ -166,7 +169,7 @@ public class PlayerHealth : MonoBehaviour
         currentHealth = maxHealth;
         isDead = false;
         deathSequenceStarted = false;
-        respawnButton.interactable = true;
+        //respawnButton.interactable = true;
 
         if (losePanel != null)
             losePanel.SetActive(false);
