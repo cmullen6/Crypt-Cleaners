@@ -575,6 +575,7 @@ GameObject:
   - component: {fileID: 631933179448166387}
   - component: {fileID: 8506065632517975276}
   - component: {fileID: 1053315454280784876}
+  - component: {fileID: 1492509634524081683}
   m_Layer: 5
   m_Name: Quit Button
   m_TagString: Untagged
@@ -696,6 +697,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1492509634524081683
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927295264155955427}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &936564517360839376
 GameObject:
   m_ObjectHideFlags: 0
@@ -1287,6 +1313,7 @@ GameObject:
   - component: {fileID: 6055181172470337755}
   - component: {fileID: 5653404010103406062}
   - component: {fileID: 1728299491741766039}
+  - component: {fileID: 3746971800110780663}
   m_Layer: 5
   m_Name: Settings Button
   m_TagString: Untagged
@@ -1408,6 +1435,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &3746971800110780663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1864699709593195719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &1880717710599891560
 GameObject:
   m_ObjectHideFlags: 0
@@ -2629,6 +2681,7 @@ GameObject:
   - component: {fileID: 3346003215230245487}
   - component: {fileID: 8699231615906699277}
   - component: {fileID: 4173974105509282917}
+  - component: {fileID: 899298832168211311}
   m_Layer: 5
   m_Name: Hub Button
   m_TagString: Untagged
@@ -2750,6 +2803,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &899298832168211311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2994807037290803954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &3083155049227174309
 GameObject:
   m_ObjectHideFlags: 0
@@ -4364,6 +4442,7 @@ GameObject:
   - component: {fileID: 5313047281510966246}
   - component: {fileID: 2384864632673048444}
   - component: {fileID: 7463498336906657014}
+  - component: {fileID: 3501471287607295756}
   m_Layer: 5
   m_Name: Main MenuButton
   m_TagString: Untagged
@@ -4485,6 +4564,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &3501471287607295756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5579035487107990974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &5620824137988152820
 GameObject:
   m_ObjectHideFlags: 0
@@ -4771,6 +4875,7 @@ GameObject:
   - component: {fileID: 4898500734574454494}
   - component: {fileID: 767562384739503902}
   - component: {fileID: 104986367927357549}
+  - component: {fileID: 7577598566040370976}
   m_Layer: 5
   m_Name: Controls Button
   m_TagString: Untagged
@@ -4892,6 +4997,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &7577598566040370976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5760037057222634332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &5824982295071331463
 GameObject:
   m_ObjectHideFlags: 0
@@ -4904,6 +5034,7 @@ GameObject:
   - component: {fileID: 8529493399144527342}
   - component: {fileID: 1069181491710969841}
   - component: {fileID: 7335489600378785471}
+  - component: {fileID: 1050417426461759538}
   m_Layer: 5
   m_Name: Back Button
   m_TagString: Untagged
@@ -5025,6 +5156,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1050417426461759538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5824982295071331463}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &5875641133615769534
 GameObject:
   m_ObjectHideFlags: 0
@@ -5702,6 +5858,7 @@ GameObject:
   - component: {fileID: 4198767260398179283}
   - component: {fileID: 4659141881844574876}
   - component: {fileID: 3138534762866410069}
+  - component: {fileID: 9049754315862765175}
   m_Layer: 5
   m_Name: Main Menu Button
   m_TagString: Untagged
@@ -5823,6 +5980,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &9049754315862765175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6781609644610297711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &6797451438309992449
 GameObject:
   m_ObjectHideFlags: 0
@@ -6323,6 +6505,7 @@ GameObject:
   - component: {fileID: 107782060895807564}
   - component: {fileID: 1064513815370220921}
   - component: {fileID: 4175435954999486298}
+  - component: {fileID: 3980278986550980958}
   m_Layer: 5
   m_Name: Unpause Button
   m_TagString: Untagged
@@ -6444,6 +6627,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &3980278986550980958
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7981203523413742271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &8188110146660605155
 GameObject:
   m_ObjectHideFlags: 0
@@ -7228,6 +7436,7 @@ GameObject:
   - component: {fileID: 970198329541775996}
   - component: {fileID: 1732579855055006289}
   - component: {fileID: 7994392794564486771}
+  - component: {fileID: 1803939876983757250}
   m_Layer: 5
   m_Name: Resurrect Button
   m_TagString: Untagged
@@ -7349,6 +7558,31 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &1803939876983757250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9145141715119257368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &9168093736061999785
 GameObject:
   m_ObjectHideFlags: 0
@@ -7498,6 +7732,7 @@ GameObject:
   - component: {fileID: 8658016731871675504}
   - component: {fileID: 7505329347860149112}
   - component: {fileID: 2756939799767430296}
+  - component: {fileID: 6114962537548639228}
   m_Layer: 5
   m_Name: Back Button
   m_TagString: Untagged
@@ -7619,3 +7854,28 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: ButtonClickAudio
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &6114962537548639228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9194068761088324455}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}

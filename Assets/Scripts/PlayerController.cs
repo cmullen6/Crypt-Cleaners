@@ -270,12 +270,12 @@ public class PlayerController : MonoBehaviour
             return;
 
         // Plays dodge audio clip
-       // if (playerDodgeAudioClips != null)
-       // {
+        if (playerDodgeAudioClips != null)
+        {
 
-            //AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
+            AudioManager.instance.RandomSoundFXPlay(playerDodgeAudioClips, transform, 1f);
 
-        //}
+        }
 
         dodgeDirection = moveInput.sqrMagnitude > 0.01f
             ? moveInput.normalized

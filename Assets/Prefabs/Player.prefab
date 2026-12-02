@@ -154,6 +154,10 @@ MonoBehaviour:
   limitAimRadius: 1
   animator: {fileID: 0}
   spriteFlasher: {fileID: 1492462964167188383}
+  playerDodgeAudioClips:
+  - {fileID: 8300000, guid: 4a8ebedda58b5cd4098f47fe167b1c13, type: 3}
+  - {fileID: 8300000, guid: 9c78e98750dd66d49a4665e69c616060, type: 3}
+  mainMixer: {fileID: 24100000, guid: ff1c93a6afa873b4496c19d4ec43287c, type: 2}
   dodgeSpeed: 12
   dodgeDuration: 0.2
   iFramesDuration: 0.9
@@ -180,6 +184,13 @@ MonoBehaviour:
   trash: {fileID: 3648651094384953174, guid: fdb42ff069d3edc4cb14d1ee1d9dd767, type: 3}
   respawnButton: {fileID: 0}
   hurtHitstop: 0.08
+  playerDamageAudioClips:
+  - {fileID: 8300000, guid: 0102db48f7dbf3645ab265397b26b246, type: 3}
+  - {fileID: 8300000, guid: f78a6fbfdca356a439ab3f1255b5f89f, type: 3}
+  - {fileID: 8300000, guid: a9515dd1a449fea4d8db33f8b5890e79, type: 3}
+  - {fileID: 8300000, guid: f5d90aef0b09e214e8915b48e05f2f4b, type: 3}
+  playerDeathAudioClip: {fileID: 8300000, guid: 6343943f4b65726498411dd93596ac5a, type: 3}
+  resurrectAudioClip: {fileID: 8300000, guid: f6b50d49abb290a48ae357b380e02bf7, type: 3}
 --- !u!50 &5833541651950451658
 Rigidbody2D:
   serializedVersion: 5
@@ -323,6 +334,7 @@ MonoBehaviour:
   rotationOffset: 180
   mouseButton: 0
   cleaningParameter: IsCleaning
+  mainMixer: {fileID: 24100000, guid: ff1c93a6afa873b4496c19d4ec43287c, type: 2}
 --- !u!1 &5618628496300127127
 GameObject:
   m_ObjectHideFlags: 0
@@ -607,6 +619,15 @@ MonoBehaviour:
   cleaningSpeed: 50
   cleaningOrigin: {fileID: 4917647319429993109}
   gooSurfaces:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}

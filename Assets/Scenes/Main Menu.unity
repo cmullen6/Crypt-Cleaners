@@ -789,6 +789,7 @@ GameObject:
   - component: {fileID: 499737450}
   - component: {fileID: 499737449}
   - component: {fileID: 499737448}
+  - component: {fileID: 499737451}
   m_Layer: 0
   m_Name: Back Button
   m_TagString: Untagged
@@ -922,6 +923,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 499737446}
   m_CullTransparentMesh: 1
+--- !u!114 &499737451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499737446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &510391062
 GameObject:
   m_ObjectHideFlags: 0
@@ -1175,6 +1189,7 @@ GameObject:
   - component: {fileID: 597669629}
   - component: {fileID: 597669628}
   - component: {fileID: 597669627}
+  - component: {fileID: 597669630}
   m_Layer: 0
   m_Name: ' Settings Button'
   m_TagString: Untagged
@@ -1308,6 +1323,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 597669625}
   m_CullTransparentMesh: 1
+--- !u!114 &597669630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 597669625}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &643766295
 GameObject:
   m_ObjectHideFlags: 0
@@ -3577,7 +3605,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
-  buttonHoverAudioClip: {fileID: 8300000, guid: dfbaf6e9c93bd874a85892aeaf8d6c29, type: 3}
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &1427427860
 GameObject:
   m_ObjectHideFlags: 0
@@ -3754,6 +3782,7 @@ GameObject:
   - component: {fileID: 1538201751}
   - component: {fileID: 1538201750}
   - component: {fileID: 1538201749}
+  - component: {fileID: 1538201752}
   m_Layer: 0
   m_Name: Quit Button
   m_TagString: Untagged
@@ -3887,6 +3916,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1538201747}
   m_CullTransparentMesh: 1
+--- !u!114 &1538201752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538201747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &1545103602
 GameObject:
   m_ObjectHideFlags: 0
@@ -4162,7 +4204,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuManager
   controlsPanel: {fileID: 1830553277}
   settingsPanel: {fileID: 1427427860}
-  buttonClickAudioClip: {fileID: 0}
+  buttonClickAudioClip: {fileID: 8300000, guid: b8a7f50cdde7c46498a14015fc0f4601, type: 3}
 --- !u!1 &1830553277
 GameObject:
   m_ObjectHideFlags: 0
@@ -4709,6 +4751,7 @@ GameObject:
   - component: {fileID: 2004075190}
   - component: {fileID: 2004075189}
   - component: {fileID: 2004075188}
+  - component: {fileID: 2004075191}
   m_Layer: 0
   m_Name: Controls Button
   m_TagString: Untagged
@@ -4842,6 +4885,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2004075186}
   m_CullTransparentMesh: 1
+--- !u!114 &2004075191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2004075186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1 &2058881583
 GameObject:
   m_ObjectHideFlags: 0
@@ -4993,6 +5049,7 @@ GameObject:
   - component: {fileID: 2104619432}
   - component: {fileID: 2104619431}
   - component: {fileID: 2104619430}
+  - component: {fileID: 2104619433}
   m_Layer: 0
   m_Name: Back Button
   m_TagString: Untagged
@@ -5126,6 +5183,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2104619428}
   m_CullTransparentMesh: 1
+--- !u!114 &2104619433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2104619428}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81b01fda912000441805807f1f5dedea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonHover
+  buttonHoverAudioClip: {fileID: 8300000, guid: a9e317d62149e4e46af3245a9f6927fc, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
