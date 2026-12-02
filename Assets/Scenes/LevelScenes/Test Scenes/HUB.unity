@@ -853,6 +853,7 @@ MonoBehaviour:
   unlockedVisual: {fileID: 4804116317740944527, guid: 1ec463fc7b3cff744a3f58efc1b02cda, type: 3}
   doorOpenAudioClip: {fileID: 0}
   doorCloseAudioClip: {fileID: 0}
+  enterDoorAudioClip: {fileID: 0}
 --- !u!212 &368689805
 SpriteRenderer:
   serializedVersion: 3
@@ -4418,8 +4419,8 @@ MonoBehaviour:
   controlsPanel: {fileID: 190627149}
   settingsPanel: {fileID: 1186919512}
   itemsPanel: {fileID: 1950599386}
-  buttonClickAudioClip: {fileID: 0}
-  upgradeAudioClip: {fileID: 0}
+  buttonClickAudioClip: {fileID: 8300000, guid: b8a7f50cdde7c46498a14015fc0f4601, type: 3}
+  upgradeAudioClip: {fileID: 8300000, guid: 4ff76f16882f5834d8bc8a7557f45f64, type: 3}
 --- !u!4 &1481895929
 Transform:
   m_ObjectHideFlags: 0

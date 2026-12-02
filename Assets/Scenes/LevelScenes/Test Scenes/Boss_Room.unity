@@ -25343,12 +25343,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 962dd731f0761944bb9eab6585deff0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  pausePanel: {fileID: 0}
-  controlsPanel: {fileID: 0}
-  settingsPanel: {fileID: 0}
-  itemsPanel: {fileID: 0}
-  buttonClickAudioClip: {fileID: 0}
-  upgradeAudioClip: {fileID: 0}
+  pausePanel: {fileID: 1604877950}
+  controlsPanel: {fileID: 1604877949}
+  settingsPanel: {fileID: 1604877948}
+  itemsPanel: {fileID: 1604877947}
+  buttonClickAudioClip: {fileID: 8300000, guid: b8a7f50cdde7c46498a14015fc0f4601, type: 3}
+  upgradeAudioClip: {fileID: 8300000, guid: 4ff76f16882f5834d8bc8a7557f45f64, type: 3}
 --- !u!4 &1183360140
 Transform:
   m_ObjectHideFlags: 0
@@ -33622,6 +33622,26 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4617067799915196299, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
   m_PrefabInstance: {fileID: 1604877945}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1604877947 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3456579664206310273, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1604877945}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1604877948 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2858497004227725808, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1604877945}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1604877949 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1345063496673950152, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1604877945}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1604877950 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2367493300490416769, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1604877945}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1606920520
 GameObject:
   m_ObjectHideFlags: 0
@@ -36508,6 +36528,7 @@ MonoBehaviour:
   unlockedVisual: {fileID: 0}
   doorOpenAudioClip: {fileID: 0}
   doorCloseAudioClip: {fileID: 0}
+  enterDoorAudioClip: {fileID: 0}
 --- !u!212 &1711775582
 SpriteRenderer:
   serializedVersion: 3
@@ -40060,6 +40081,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1889282962}
+  - component: {fileID: 1889282966}
   - component: {fileID: 1889282965}
   - component: {fileID: 1889282964}
   m_Layer: 0
@@ -40188,7 +40210,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1889282961}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 3357012054431368463, guid: ff1c93a6afa873b4496c19d4ec43287c, type: 2}
   m_audioClip: {fileID: 0}
@@ -40278,6 +40300,20 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1889282966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1889282961}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f7fa629a52392f498211dfa484e28c6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioQue
+  audioSourceIntro: {fileID: 1889282965}
+  audioSourceLoop: {fileID: 1889282964}
 --- !u!1 &1899943326
 GameObject:
   m_ObjectHideFlags: 0
