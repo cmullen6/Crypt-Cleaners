@@ -145,5 +145,16 @@ MonoBehaviour:
   resourceType: 0
   amount: 100
   destination: 1
+  spriteRenderer: {fileID: 0}
+  goldSprite: {fileID: -6301429047446442448, guid: 5ba5d6fe01d3953418bb3f0bbb6830ec, type: 3}
+  resourceASprite: {fileID: 516811619444123173, guid: ab2cd0b524590514e9283cfaf19f19ed, type: 3}
+  resourceBSprite: {fileID: 7085349508055515250, guid: 14d2685bd737a534f9a90ce59061e5c3, type: 3}
+  resourceCSprite: {fileID: 1575834923750998377, guid: b63de8d98b5aaee47af9799b88ae6e3d, type: 3}
+  resourceDSprite: {fileID: -6197279373627821540, guid: f4eb9ecb27d943544af39557dec15262, type: 3}
+  rb: {fileID: 0}
+  minimumLaunchSpeed: 2
+  maximumLaunchSpeed: 4
+  launchDamping: 5
+  randomRotation: 1
   playerTag: Player
   destroyOnCollect: 1
