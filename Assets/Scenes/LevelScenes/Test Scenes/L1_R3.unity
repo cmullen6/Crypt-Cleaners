@@ -13935,6 +13935,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa234afb980e06d4c84394954262db84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &481024787 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 886729554760654245, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+  m_PrefabInstance: {fileID: 481024784}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 573f5b9a0b7f7834589b56ae16ca271f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RunResourceWallet
 --- !u!1 &489169325
 GameObject:
   m_ObjectHideFlags: 0
@@ -24821,6 +24832,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: Resurrect
       objectReference: {fileID: 0}
+    - target: {fileID: 8059672000925145161, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+      propertyPath: resourceWallet
+      value: 
+      objectReference: {fileID: 481024787}
     - target: {fileID: 8159840653197909123, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
