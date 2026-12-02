@@ -1112,7 +1112,9 @@ MonoBehaviour:
   firePoint: {fileID: 149224228}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!212 &74556484
 SpriteRenderer:
   serializedVersion: 3
@@ -1506,7 +1508,9 @@ MonoBehaviour:
   firePoint: {fileID: 1638999893}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
+  - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
 --- !u!212 &108349432
 SpriteRenderer:
   serializedVersion: 3
@@ -4900,7 +4904,10 @@ MonoBehaviour:
   firePoint: {fileID: 1779524224}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: ec99870bcb70bf94a9379f7d8f3be32a, type: 3}
+  - {fileID: 8300000, guid: 93aadcdb7b3918d4693290610d51b39a, type: 3}
+  - {fileID: 8300000, guid: 5b4de2a200a643e43a2908547acd4cf2, type: 3}
 --- !u!212 &317403815
 SpriteRenderer:
   serializedVersion: 3
@@ -32547,7 +32554,10 @@ MonoBehaviour:
   firePoint: {fileID: 1765202637}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 8
-  enemyAudioClips: []
+  enemyAudioClips:
+  - {fileID: 8300000, guid: ec99870bcb70bf94a9379f7d8f3be32a, type: 3}
+  - {fileID: 8300000, guid: 93aadcdb7b3918d4693290610d51b39a, type: 3}
+  - {fileID: 8300000, guid: 5b4de2a200a643e43a2908547acd4cf2, type: 3}
 --- !u!212 &1526279639
 SpriteRenderer:
   serializedVersion: 3
