@@ -27,6 +27,7 @@ public class CleaningSpot : MonoBehaviour
     [Header("Resource Drops")]
     [SerializeField, Range(0f, 100f)]
     private float dropChance = 100f;
+    [SerializeField] private float dropArea;
 
     [SerializeField, Range(1, 2)]
     private int minResourceTypes = 1;
@@ -250,10 +251,10 @@ public class CleaningSpot : MonoBehaviour
 
         // Give each resource a slightly different spawn position.
         Vector2 randomOffset =
-            Random.insideUnitCircle * 5f;
+            Random.insideUnitCircle * dropArea;
 
         Vector3 spawnPosition = transform.position +
-            new Vector3(randomOffset.x, randomOffset.y, 0f);
+            new Vector3(0f, -5f, 0f);
 
         GameObject pickup = Instantiate(
             option.pickupPrefab,
