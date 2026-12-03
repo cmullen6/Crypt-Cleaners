@@ -250,7 +250,7 @@ public class CleaningSpot : MonoBehaviour
 
         // Give each resource a slightly different spawn position.
         Vector2 randomOffset =
-            Random.insideUnitCircle * 0.15f;
+            Random.insideUnitCircle * 5f;
 
         Vector3 spawnPosition = transform.position +
             new Vector3(randomOffset.x, randomOffset.y, 0f);
