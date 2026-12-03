@@ -388,6 +388,8 @@ MonoBehaviour:
   dirtySprite: {fileID: 7813432339415957146, guid: ca0f207a533d2a44b8f90ed7e2229376, type: 3}
   cleanSprite: {fileID: 8129540724952249189, guid: 060a5c4153284c24ca6c5d8c2add5a1f, type: 3}
   sparklePrefab: {fileID: 6919787392753569328, guid: e0ee2707f5f94ca4ca0ed5663e7b5b25, type: 3}
+  dingAudioClip: {fileID: 8300000, guid: 7c189142ed2cb574ead84785457e62bd, type: 3}
+  trashCleanAudioClip: {fileID: 8300000, guid: cc42f5473049ced4b9f863dd49985dc0, type: 3}
   progressBar: {fileID: 2766618518634171211}
   dropChance: 100
   minResourceTypes: 1
@@ -458,8 +460,8 @@ Transform:
   m_GameObject: {fileID: 5025495815013139553}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: -0.7071068, w: -0.7071068}
-  m_LocalPosition: {x: -0.18, y: 0.53, z: 0}
-  m_LocalScale: {x: 3.3044622, y: 3.3044622, z: 3.3044631}
+  m_LocalPosition: {x: -0.27, y: 2.04, z: 0}
+  m_LocalScale: {x: 4.5310783, y: 4.5310783, z: 4.53108}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4109517645267226905}
