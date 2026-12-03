@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1226644196575277266}
   - component: {fileID: 107239201683725113}
   - component: {fileID: 7255937633296062449}
+  - component: {fileID: 8814751684443585047}
   m_Layer: 0
   m_Name: Bed_0
   m_TagString: Untagged
@@ -139,3 +140,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.38, y: 0.21}
   m_EdgeRadius: 0
+--- !u!114 &8814751684443585047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4435413872762995617}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891ac7f21dd55ce41b3eb54842b987fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestroyProjectileOnHit

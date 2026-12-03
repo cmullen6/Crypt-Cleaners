@@ -27,8 +27,8 @@ Transform:
   m_GameObject: {fileID: 5957550473785245678}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.023281, y: 0.342, z: 0}
-  m_LocalScale: {x: 0.60465723, y: 1.0581502, z: 0.60465723}
+  m_LocalPosition: {x: -0.032129, y: 0.53267, z: 0}
+  m_LocalScale: {x: 1.2942982, y: 1.479198, z: 1.0565699}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8586034373972508015}
@@ -104,11 +104,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 23.405245
+      value: 4.75
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.98
+      value: -97.55
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -116,7 +116,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalRotation.x
@@ -128,7 +128,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -140,19 +140,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 735334920898603747, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
+      value: 180
       objectReference: {fileID: 0}
     - target: {fileID: 1613287819912425712, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalScale.x
-      value: 2.3169239
+      value: 3.381782
       objectReference: {fileID: 0}
     - target: {fileID: 1613287819912425712, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalScale.y
-      value: 3.2036479
+      value: 6.780265
       objectReference: {fileID: 0}
     - target: {fileID: 1613287819912425712, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.4808291
+      value: 2.1614182
+      objectReference: {fileID: 0}
+    - target: {fileID: 1613287819912425712, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -23
       objectReference: {fileID: 0}
     - target: {fileID: 3785440047685357857, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_AnchorMax.y
@@ -160,8 +164,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4718848052014202799, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
       propertyPath: m_Name
-      value: ToiletBroken_0 Variant
+      value: FinishedToilet
       objectReference: {fileID: 0}
+    - target: {fileID: 6503980054948513687, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
+      propertyPath: dingAudioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 7c189142ed2cb574ead84785457e62bd, type: 3}
+    - target: {fileID: 6503980054948513687, guid: bf708919f04affd4da31dd3a86494e1d, type: 3}
+      propertyPath: trashCleanAudioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: cc42f5473049ced4b9f863dd49985dc0, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
