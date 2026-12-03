@@ -1,36 +1,40 @@
+using Unity.Collections.Tests.CoreCLR.TestJobs;
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
 
 public class PersistantMusic : MonoBehaviour
 {
 
-    // definitively need to mess with so it reads specific scenes
-
-
     private int currentScene;
 
+    public static PersistantMusic instance;
+
+    private void Awake()
+    {
+        
+        if (instance == null)
+        {
+
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+
+
+        }
+        else
+        {
+
+            Destroy(gameObject);
+
+        }
+
+
+    }
 
     private void Update()
     {
 
         currentScene = SceneManager.GetActiveScene().buildIndex;
-
-    }
-
-
-    private void Awake()
-    {
-
-        GameObject[] musicObj = GameObject.FindGameObjectsWithTag("FightMusic");
-        /*
-        if (musicObj.Length > 7)
-        {
-
-            Destroy(this.gameObject);
-
-        }
-        */
-
 
         if (currentScene == 0 || currentScene == 1 || currentScene == 9)
         {
@@ -39,9 +43,7 @@ public class PersistantMusic : MonoBehaviour
 
         }
 
-
-        DontDestroyOnLoad(this.gameObject);
-
     }
+
 
 }
