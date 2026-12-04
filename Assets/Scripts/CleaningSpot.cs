@@ -254,7 +254,7 @@ public class CleaningSpot : MonoBehaviour
             Random.insideUnitCircle * dropArea;
 
         Vector3 spawnPosition = transform.position +
-            new Vector3(0f, -4f, 0f);
+            new Vector3(0f, -2.5f, 0f);
 
         GameObject pickup = Instantiate(
             option.pickupPrefab,

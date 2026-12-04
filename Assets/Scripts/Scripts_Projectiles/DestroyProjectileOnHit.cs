@@ -9,5 +9,10 @@ public class DestroyProjectileOnHit : MonoBehaviour
         {
             Destroy(collision.gameObject);
         }
+
+        if (collision.gameObject.CompareTag("Resource"))
+        {
+            Destroy(collision.gameObject);
+        }
     }
 }

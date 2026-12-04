@@ -28,6 +28,66 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -0.08
       objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[2].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[2].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[2].resourceType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[2].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: possibleDrops.Array.data[2].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6304459689498928299, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -38,7 +98,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6795139741945118525, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_TagString
-      value: Untagged
+      value: Trash
       objectReference: {fileID: 0}
     - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_LocalPosition.x
