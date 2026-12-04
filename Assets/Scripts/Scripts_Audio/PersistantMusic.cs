@@ -36,7 +36,7 @@ public class PersistantMusic : MonoBehaviour
 
         currentScene = SceneManager.GetActiveScene().buildIndex;
 
-        if (currentScene == 0 || currentScene == 1 || currentScene == 9)
+        if (currentScene == 0 || currentScene == 1 || currentScene == 9 || currentScene == 13)
         {
 
             Destroy(this.gameObject);
