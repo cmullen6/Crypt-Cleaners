@@ -68,6 +68,8 @@ public class UIManager : MonoBehaviour
 
         }
 
+        /*
+
         // turns on inventory on tab down
         if (Keyboard.current.tabKey.wasPressedThisFrame)
         {
@@ -83,6 +85,8 @@ public class UIManager : MonoBehaviour
             itemsPanel.SetActive(false);
 
         }
+
+        */
 
     }
 
