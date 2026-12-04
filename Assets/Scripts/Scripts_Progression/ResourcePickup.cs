@@ -85,19 +85,19 @@ public class ResourcePickup : MonoBehaviour
                 selectedSprite = goldSprite;
                 break;
 
-            case ResourceType.ResourceA:
+            case ResourceType.Wood:
                 selectedSprite = resourceASprite;
                 break;
 
-            case ResourceType.ResourceB:
+            case ResourceType.Stone:
                 selectedSprite = resourceBSprite;
                 break;
 
-            case ResourceType.ResourceC:
+            case ResourceType.Iron:
                 selectedSprite = resourceCSprite;
                 break;
 
-            case ResourceType.ResourceD:
+            case ResourceType.LichGem:
                 selectedSprite = resourceDSprite;
                 break;
         }

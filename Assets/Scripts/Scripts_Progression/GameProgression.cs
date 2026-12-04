@@ -75,10 +75,10 @@ public class GameProgression : MonoBehaviour
         }
 
         resources[ResourceType.Gold] = startingGold;
-        resources[ResourceType.ResourceA] = startingResourceA;
-        resources[ResourceType.ResourceB] = startingResourceB;
-        resources[ResourceType.ResourceC] = startingResourceC;
-        resources[ResourceType.ResourceD] = startingResourceD;
+        resources[ResourceType.Wood] = startingResourceA;
+        resources[ResourceType.Stone] = startingResourceB;
+        resources[ResourceType.Iron] = startingResourceC;
+        resources[ResourceType.LichGem] = startingResourceD;
     }
 
     public int GetResource(ResourceType type)

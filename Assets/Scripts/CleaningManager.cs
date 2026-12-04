@@ -22,10 +22,10 @@ public class CleaningManager : MonoBehaviour
     private ResourceType[] possibleRewards =
     {
         ResourceType.Gold,
-        ResourceType.ResourceA,
-        ResourceType.ResourceB,
-        ResourceType.ResourceC,
-        ResourceType.ResourceD
+        ResourceType.Wood,
+        ResourceType.Stone,
+        ResourceType.Iron,
+        ResourceType.LichGem
     };
 
     [SerializeField, Min(1)] private int minimumRewardAmount = 1;
@@ -108,10 +108,10 @@ public class CleaningManager : MonoBehaviour
         ResourceType[] available =
         {
             ResourceType.Gold,
-            ResourceType.ResourceA,
-            ResourceType.ResourceB,
-            ResourceType.ResourceC,
-            ResourceType.ResourceD
+            ResourceType.Wood,
+            ResourceType.Stone,
+            ResourceType.Iron,
+            ResourceType.LichGem
         };
 
         resource = available[Random.Range(0, available.Length)];

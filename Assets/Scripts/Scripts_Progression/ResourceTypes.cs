@@ -5,10 +5,10 @@ using UnityEngine;
 public enum ResourceType
 {
     Gold,
-    ResourceA,
-    ResourceB,
-    ResourceC,
-    ResourceD
+    Wood,
+    Stone,
+    Iron,
+    LichGem
 }
 
 [Serializable]
