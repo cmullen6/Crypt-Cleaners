@@ -1,4 +1,3 @@
-
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -97,13 +96,7 @@ public class ExitDoor : MonoBehaviour
         if (hasExited || !other.CompareTag("Player"))
             return;
 
-        if (CleaningManager.Instance == null)
-        {
-            Debug.LogError("ExitDoor: CleaningManager is missing.", this);
-            return;
-        }
-
-        if (!CleaningManager.Instance.RoomComplete)
+        if (CleaningManager.Instance != null && !CleaningManager.Instance.RoomComplete)
         {
             Debug.Log("Clean the entire room before leaving!");
             return;
@@ -116,11 +109,21 @@ public class ExitDoor : MonoBehaviour
             return;
         }
 
-        // The next room will award the resource shown on this door.
+        // The next room will award the resource shown on this door
         CleaningManager.PrepareNextRoomReward(
             rewardResource, rewardAmount);
 
         hasExited = true;
+
+        if (RunManager.Instance != null)
+        {
+            if (!RunManager.Instance.RunActive)
+            {
+                RunManager.Instance.StartNewRun();
+            }
+
+            RunManager.Instance.CommitCurrentRoomResources();
+        }
 
         SceneManager.LoadScene(nextSceneName);
 

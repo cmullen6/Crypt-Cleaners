@@ -196,4 +196,12 @@ public class PlayerHealth : MonoBehaviour
     {
         CancelInvoke(nameof(Respawn));
     }
+
+    public void ApplyRunHealthState(int syncedMaxHealth, int syncedCurrentHealth)
+    {
+        maxHealth = Mathf.Max(1, syncedMaxHealth);
+        currentHealth = Mathf.Clamp(syncedCurrentHealth, 0, maxHealth);
+        isDead = currentHealth <= 0;
+        deathSequenceStarted = false;
+    }
 }

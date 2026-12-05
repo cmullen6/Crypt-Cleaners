@@ -5,6 +5,16 @@ using UnityEngine;
 
 public class ProjectileSpawner : MonoBehaviour
 {
+    [System.Serializable]
+    public struct PatternAnimationEntry
+    {
+        public BulletPatternData pattern;
+        public AnimationClip windupClip;
+        public AnimationClip fireClip;
+        public AnimationClip projectileClip;
+        [Min(0f)] public float windupDelay;
+    }
+
     [Header("Pattern Sequencing")]
     [SerializeField] private BulletPatternData[] patternSequence;
     private int currentPatternIndex = 0;
@@ -17,10 +27,19 @@ public class ProjectileSpawner : MonoBehaviour
     [SerializeField] private float attackInterval = 2.0f; // Make sure to have it at the very least match the duration of pattern.
                                                           // Any less will result in more than one of the same pattern in that duration
 
+    [Header("Animation")]
+    [SerializeField] private Animator attackAnimator;
+    [SerializeField] private AnimationClip defaultWindupClip;
+    [SerializeField] private AnimationClip defaultFireClip;
+    [SerializeField] private AnimationClip defaultProjectileClip;
+    [SerializeField, Min(0f)] private float defaultWindupDelay = 0f;
+    [SerializeField] private List<PatternAnimationEntry> patternAnimations = new List<PatternAnimationEntry>();
+
     [Header("Audio")]
     [SerializeField] private AudioClip[] enemyAudioClips;
 
     private Coroutine activeSpiralRoutine; // Safety check to prevent multiple routines
+    private Coroutine activeAttackRoutine;
 
     private void Start()
     {
@@ -58,7 +77,7 @@ public class ProjectileSpawner : MonoBehaviour
                 {
 
                     // Plays enemy attack audio clip
-                    if (enemyAudioClips != null)
+                    if (enemyAudioClips != null && AudioManager.instance != null)
                     {
 
                         AudioManager.instance.RandomSoundFXPlay(enemyAudioClips, transform, 1f);
@@ -76,28 +95,19 @@ public class ProjectileSpawner : MonoBehaviour
             yield return new WaitForSeconds(attackInterval);
         }
 
-        
+
     }
 
     public void ExecuteAttack(BulletPatternData patternData)
     {
-        if (patternData is LinearPatternData linearData)
+        if (patternData == null) return;
+
+        if (activeAttackRoutine != null)
         {
-            HandleLinear(linearData);
+            StopCoroutine(activeAttackRoutine);
         }
-        
-        else if (patternData is RadialBurstPatternData radialData)
-        {
-            HandleRadialBurst(radialData);
-        }
-        else if (patternData is SpiralPatternData spiralData)
-        {
-            HandleSpiral(spiralData);
-        }
-        else if (patternData is SpreadPatternData spreadData)
-        {
-            HandleSpread(spreadData);
-        }
+
+        activeAttackRoutine = StartCoroutine(ExecuteAttackRoutine(patternData));
     }
 
     public void ExecuteAttack()
@@ -110,12 +120,135 @@ public class ProjectileSpawner : MonoBehaviour
         }
     }
 
+    private IEnumerator ExecuteAttackRoutine(BulletPatternData patternData)
+    {
+        GetPatternClips(
+            patternData,
+            out AnimationClip windupClip,
+            out AnimationClip fireClip,
+            out _,
+            out float windupDelay
+        );
+
+        if (windupClip != null)
+        {
+            PlayClipOnAnimator(attackAnimator, windupClip);
+        }
+
+        if (windupDelay > 0f)
+        {
+            yield return new WaitForSeconds(windupDelay);
+        }
+
+        if (fireClip != null)
+        {
+            PlayClipOnAnimator(attackAnimator, fireClip);
+        }
+
+        if (patternData is LinearPatternData linearData)
+        {
+            HandleLinear(linearData);
+        }
+
+        else if (patternData is RadialBurstPatternData radialData)
+        {
+            HandleRadialBurst(radialData);
+        }
+        else if (patternData is SpiralPatternData spiralData)
+        {
+            HandleSpiral(spiralData);
+        }
+        else if (patternData is SpreadPatternData spreadData)
+        {
+            HandleSpread(spreadData);
+        }
+
+        activeAttackRoutine = null;
+    }
+
     // Helper to get the correct prefab from data, falling back if necessary
     private GameObject GetPrefabToSpawn(BulletPatternData data, GameObject specificPrefab = null)
     {
         if (specificPrefab != null) return specificPrefab;
         if (data != null && data.ProjectilePrefab != null) return data.ProjectilePrefab;
         return fallbackProjectilePrefab;
+    }
+
+    //---------------------------------
+    // ANIMATION HELPERS
+    //---------------------------------
+
+    private bool TryGetAnimationEntry(BulletPatternData patternData, out PatternAnimationEntry entry)
+    {
+        if (patternData != null && patternAnimations != null)
+        {
+            for (int i = 0; i < patternAnimations.Count; i++)
+            {
+                if (patternAnimations[i].pattern == patternData)
+                {
+                    entry = patternAnimations[i];
+                    return true;
+                }
+            }
+        }
+
+        entry = default;
+        return false;
+    }
+
+    private void GetPatternClips(
+        BulletPatternData patternData,
+        out AnimationClip windupClip,
+        out AnimationClip fireClip,
+        out AnimationClip projectileClip,
+        out float windupDelay)
+    {
+        windupClip = defaultWindupClip;
+        fireClip = defaultFireClip;
+        projectileClip = defaultProjectileClip;
+        windupDelay = defaultWindupDelay;
+
+        if (TryGetAnimationEntry(patternData, out PatternAnimationEntry entry))
+        {
+            if (entry.windupClip != null) windupClip = entry.windupClip;
+            if (entry.fireClip != null) fireClip = entry.fireClip;
+            if (entry.projectileClip != null) projectileClip = entry.projectileClip;
+            if (entry.windupDelay > 0f) windupDelay = entry.windupDelay;
+        }
+    }
+
+    private void PlayClipOnAnimator(Animator targetAnimator, AnimationClip clip)
+    {
+        if (targetAnimator == null || clip == null) return;
+
+        if (targetAnimator.runtimeAnimatorController is AnimatorOverrideController overrideController)
+        {
+            overrideController[clip.name] = clip;
+            targetAnimator.Play(clip.name, 0, 0f);
+            return;
+        }
+
+        if (targetAnimator.runtimeAnimatorController != null)
+        {
+            var tempOverride = new AnimatorOverrideController(targetAnimator.runtimeAnimatorController);
+            foreach (var animClip in tempOverride.animationClips)
+            {
+                tempOverride[animClip.name] = clip;
+            }
+            targetAnimator.runtimeAnimatorController = tempOverride;
+            targetAnimator.Play(clip.name, 0, 0f);
+        }
+    }
+
+    private void ApplyProjectileAnimation(GameObject spawnedProjectile, AnimationClip projectileClip)
+    {
+        if (spawnedProjectile == null || projectileClip == null) return;
+
+        Animator projAnimator = spawnedProjectile.GetComponentInChildren<Animator>();
+        if (projAnimator != null)
+        {
+            PlayClipOnAnimator(projAnimator, projectileClip);
+        }
     }
 
     //--------------------------------- 
@@ -132,6 +265,8 @@ public class ProjectileSpawner : MonoBehaviour
         int shotsToFire = data.isBurst ? Mathf.Max(1, data.burstCount) : 1;
         float delayBetweenShots = data.isBurst ? data.burstInterval : 0f;
 
+        GetPatternClips(data, out _, out _, out AnimationClip projectileClip, out _);
+
         for (int i = 0; i < shotsToFire; i++)
         {
             GameObject prefabToUse = GetPrefabToSpawn(data);
@@ -145,6 +280,7 @@ public class ProjectileSpawner : MonoBehaviour
 
                 // Apply scale
                 spawnedProjectile.transform.localScale = Vector3.one * data.ProjectileScale;
+                ApplyProjectileAnimation(spawnedProjectile, projectileClip);
 
                 // Check if it's a standard projectile
                 HazardProjectile hazard = spawnedProjectile.GetComponent<HazardProjectile>();
@@ -186,6 +322,8 @@ public class ProjectileSpawner : MonoBehaviour
         GameObject prefabToUse = GetPrefabToSpawn(data);
         if (prefabToUse == null) return;
 
+        GetPatternClips(data, out _, out _, out AnimationClip projectileClip, out _);
+
         float angleStep = 360f / data.ProjectileCount;
         float currentAngle = 0f;
 
@@ -196,6 +334,8 @@ public class ProjectileSpawner : MonoBehaviour
             Quaternion rotation = Quaternion.Euler(0, 0, currentAngle);
 
             GameObject spawnedProjectile = Instantiate(prefabToUse, firePoint.position, rotation);
+            ApplyProjectileAnimation(spawnedProjectile, projectileClip);
+
             HazardProjectile hazard = spawnedProjectile.GetComponent<HazardProjectile>();
 
             if (hazard != null)
@@ -217,6 +357,8 @@ public class ProjectileSpawner : MonoBehaviour
         GameObject prefabToUse = GetPrefabToSpawn(data);
         if (prefabToUse == null) return;
 
+        GetPatternClips(data, out _, out _, out AnimationClip projectileClip, out _);
+
         float centerAngle = firePoint.eulerAngles.z;
         float startAngle = centerAngle - (data.SpreadAngle / 2f);
         float angleStep = data.ProjectileCount > 1 ? data.SpreadAngle / (data.ProjectileCount - 1) : 0f;
@@ -232,6 +374,7 @@ public class ProjectileSpawner : MonoBehaviour
 
             // Apply scale
             spawnedProjectile.transform.localScale = Vector3.one * data.ProjectileScale;
+            ApplyProjectileAnimation(spawnedProjectile, projectileClip);
 
             HazardProjectile hazard = spawnedProjectile.GetComponent<HazardProjectile>();
 
@@ -258,7 +401,7 @@ public class ProjectileSpawner : MonoBehaviour
             StopCoroutine(activeSpiralRoutine);
         }
 
-        StartCoroutine(RunSpiral(data));
+        activeSpiralRoutine = StartCoroutine(RunSpiral(data));
     }
 
     private IEnumerator RunSpiral(BulletPatternData basePattern)
@@ -296,6 +439,8 @@ public class ProjectileSpawner : MonoBehaviour
 
             elapsed += fireInterval;
         }
+
+        activeSpiralRoutine = null;
     }
 
     // Helper method to handle the actual instantiation using multi-prefab system
@@ -308,6 +453,10 @@ public class ProjectileSpawner : MonoBehaviour
         Quaternion rotation = Quaternion.Euler(0, 0, angle);
 
         GameObject spawnedProjectile = Instantiate(prefabToUse, firePoint.position, rotation);
+
+        GetPatternClips(patternData, out _, out _, out AnimationClip projectileClip, out _);
+        ApplyProjectileAnimation(spawnedProjectile, projectileClip);
+
         HazardProjectile hazard = spawnedProjectile.GetComponent<HazardProjectile>();
 
         if (hazard != null)

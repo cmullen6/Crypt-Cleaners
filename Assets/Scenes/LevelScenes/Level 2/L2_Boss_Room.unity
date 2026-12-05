@@ -383,6 +383,12 @@ MonoBehaviour:
   firePoint: {fileID: 1662686004}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &6104547
 SpriteRenderer:
@@ -1012,6 +1018,12 @@ MonoBehaviour:
   firePoint: {fileID: 1610355153}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &67916054
 SpriteRenderer:
@@ -1528,6 +1540,12 @@ MonoBehaviour:
   firePoint: {fileID: 521682583}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 1
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
   - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
@@ -3043,6 +3061,12 @@ MonoBehaviour:
   firePoint: {fileID: 102167565}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6.3
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: fa424a3a1debbb9418c1a61167697b99, type: 3}
   - {fileID: 8300000, guid: dac3c0482f395c840a6272c30367ddd1, type: 3}
@@ -7339,6 +7363,12 @@ MonoBehaviour:
   firePoint: {fileID: 1632592369}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
   - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
@@ -9387,6 +9417,12 @@ MonoBehaviour:
   firePoint: {fileID: 975233942}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 4
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &503521721
 SpriteRenderer:
@@ -22242,6 +22278,12 @@ MonoBehaviour:
   firePoint: {fileID: 700782927}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &1006761641
 SpriteRenderer:
@@ -23773,6 +23815,12 @@ MonoBehaviour:
   firePoint: {fileID: 778440155}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6.3
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: fa424a3a1debbb9418c1a61167697b99, type: 3}
   - {fileID: 8300000, guid: dac3c0482f395c840a6272c30367ddd1, type: 3}
@@ -24799,6 +24847,12 @@ MonoBehaviour:
   firePoint: {fileID: 479473226}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6.3
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: fa424a3a1debbb9418c1a61167697b99, type: 3}
   - {fileID: 8300000, guid: dac3c0482f395c840a6272c30367ddd1, type: 3}
@@ -26346,6 +26400,12 @@ MonoBehaviour:
   firePoint: {fileID: 1902594161}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 4
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &1193113809
 SpriteRenderer:
@@ -29866,6 +29926,12 @@ MonoBehaviour:
   firePoint: {fileID: 1785920261}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 4
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &1378873495
 SpriteRenderer:
@@ -31440,6 +31506,12 @@ MonoBehaviour:
   firePoint: {fileID: 1838202588}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &1444701912
 SpriteRenderer:
@@ -33608,6 +33680,12 @@ MonoBehaviour:
   firePoint: {fileID: 2097542866}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: b28e9394d8aa6814a9fa1468d2d9cf15, type: 3}
   - {fileID: 8300000, guid: 5e575faba9708ca4aaa17f2f2404c15c, type: 3}
@@ -37737,6 +37815,12 @@ MonoBehaviour:
   firePoint: {fileID: 619700130}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6.3
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: fa424a3a1debbb9418c1a61167697b99, type: 3}
   - {fileID: 8300000, guid: dac3c0482f395c840a6272c30367ddd1, type: 3}
@@ -41718,6 +41802,12 @@ MonoBehaviour:
   firePoint: {fileID: 1003617854}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 4
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &1915983189
 SpriteRenderer:
@@ -41892,6 +41982,12 @@ MonoBehaviour:
   firePoint: {fileID: 1306186018}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6.3
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips:
   - {fileID: 8300000, guid: fa424a3a1debbb9418c1a61167697b99, type: 3}
   - {fileID: 8300000, guid: dac3c0482f395c840a6272c30367ddd1, type: 3}
@@ -43293,6 +43389,12 @@ MonoBehaviour:
   firePoint: {fileID: 1499763146}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 6
+  attackAnimator: {fileID: 0}
+  defaultWindupClip: {fileID: 0}
+  defaultFireClip: {fileID: 0}
+  defaultProjectileClip: {fileID: 0}
+  defaultWindupDelay: 0
+  patternAnimations: []
   enemyAudioClips: []
 --- !u!212 &1974724757
 SpriteRenderer:

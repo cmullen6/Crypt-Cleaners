@@ -1,4 +1,3 @@
-
 using UnityEngine;
 
 public class ResourcePickup : MonoBehaviour
@@ -182,6 +181,14 @@ public class ResourcePickup : MonoBehaviour
         }
         else
         {
+            if (RunManager.Instance != null)
+            {
+                RunManager.Instance.AddRunResource(
+                    resourceType,
+                    amount
+                );
+            }
+
             RunResourceWallet wallet =
                 other.GetComponent<RunResourceWallet>();
 
@@ -191,10 +198,10 @@ public class ResourcePickup : MonoBehaviour
                     other.GetComponentInParent<RunResourceWallet>();
             }
 
-            if (wallet == null)
-                return;
-
-            wallet.AddResource(resourceType, amount);
+            if (wallet != null)
+            {
+                wallet.AddResource(resourceType, amount);
+            }
         }
 
         if (destroyOnCollect)
