@@ -1176,6 +1176,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: L1_R1
+  requiresLevel2Unlocked: 0
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
   rewardAmount: 1
@@ -4522,6 +4523,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   requiredCleanPercentage: 0
+  isBossRoom: 0
+  bossRewardSpawnPoint: {fileID: 0}
+  bossLichGemAmount: 1
+  bossRewardDoorOffset: {x: 0, y: -1}
+  launchBossReward: 0
   rewardPrefab: {fileID: 3926332826228217143, guid: 59d6e881cf4aec149ba625fb8d42f296, type: 3}
   possibleRewards: 0000000001000000020000000300000004000000i
   minimumRewardAmount: 1

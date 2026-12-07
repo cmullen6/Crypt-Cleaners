@@ -30,7 +30,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float dodgeSpeed = 12f;
     [SerializeField] private float dodgeDuration = 0.2f;
     [SerializeField] private float iFramesDuration = 1.5f;
-    [SerializeField] private float dodgeCooldown = 0.75f;
+    [SerializeField] private float dodgeCooldown = 5f;
     [SerializeField] private Image cooldownImage;
 
     [Header("Damage Invulnerability")]
@@ -217,7 +217,7 @@ public class PlayerController : MonoBehaviour
             isWalking = false;
 
         }
-        
+
         if (isWalking)
         {
 
@@ -253,7 +253,7 @@ public class PlayerController : MonoBehaviour
             return Vector2.right;
 
         float angle = Mathf.Atan2(direction.y, direction.x)
-                      * Mathf.Rad2Deg;
+- Mathf.Rad2Deg;
 
         int sector = Mathf.RoundToInt(angle / 45f);
         float snappedAngle = sector * 45f * Mathf.Deg2Rad;

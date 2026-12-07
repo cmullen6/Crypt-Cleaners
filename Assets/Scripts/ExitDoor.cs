@@ -7,6 +7,12 @@ public class ExitDoor : MonoBehaviour
     [Header("Next Room")]
     [SerializeField] private string nextSceneName;
 
+    [Tooltip("If enabled, requires Level 1 to be completed (Level 2 unlocked) before entering.")]
+    [SerializeField] private bool requiresLevel2Unlocked = false;
+
+    [Tooltip("Scene loaded when this door is a Level 2 door and Level 2 is unlocked.")]
+    [SerializeField] private string level2SceneName = "L2_R1";
+
     [Header("Reward Preview")]
     [SerializeField] private TMP_Text rewardPreviewText;
 
@@ -27,6 +33,32 @@ public class ExitDoor : MonoBehaviour
 
 
     private bool hasExited;
+
+    private string ResolveTargetSceneName()
+    {
+        if (requiresLevel2Unlocked)
+        {
+            if (!string.IsNullOrWhiteSpace(level2SceneName))
+                return level2SceneName;
+
+            if (!string.IsNullOrWhiteSpace(nextSceneName))
+                return nextSceneName;
+
+            return "L2_R1";
+        }
+
+        return nextSceneName;
+    }
+
+    private bool IsLevel2GateLocked()
+    {
+        string targetScene = ResolveTargetSceneName();
+        bool isLevel2Door = requiresLevel2Unlocked || targetScene == "L2_R1" || targetScene.EndsWith("/L2_R1");
+        if (!isLevel2Door)
+            return false;
+
+        return GameProgression.Instance == null || !GameProgression.Instance.IsLevel2Unlocked;
+    }
 
     private void Start()
     {
@@ -57,8 +89,8 @@ public class ExitDoor : MonoBehaviour
     private void UpdateDoorVisuals()
     {
         bool unlocked =
-            CleaningManager.Instance != null &&
-            CleaningManager.Instance.RoomComplete;
+            (CleaningManager.Instance == null || CleaningManager.Instance.RoomComplete) &&
+            !IsLevel2GateLocked();
 
         if (lockedVisual != null)
         {
@@ -102,11 +134,28 @@ public class ExitDoor : MonoBehaviour
             return;
         }
 
-        if (string.IsNullOrWhiteSpace(nextSceneName))
+        if (IsLevel2GateLocked())
+        {
+            Debug.Log("Complete Level 1 to unlock Level 2!");
+            return;
+        }
+
+        string targetScene = ResolveTargetSceneName();
+
+        if (string.IsNullOrWhiteSpace(targetScene))
         {
             Debug.LogWarning(
                 "ExitDoor: Next Scene Name is not assigned.", this);
             return;
+        }
+
+        string currentScene = SceneManager.GetActiveScene().name;
+        if (currentScene == "Boss_Room" || currentScene.EndsWith("/Boss_Room"))
+        {
+            if (GameProgression.Instance != null)
+            {
+                GameProgression.Instance.UnlockLevel2();
+            }
         }
 
         // The next room will award the resource shown on this door
@@ -125,7 +174,8 @@ public class ExitDoor : MonoBehaviour
             RunManager.Instance.CommitCurrentRoomResources();
         }
 
-        SceneManager.LoadScene(nextSceneName);
+        Debug.Log("ExitDoor: Loading scene '" + targetScene + "'", this);
+        SceneManager.LoadScene(targetScene);
 
 
         // Plays door enter audio

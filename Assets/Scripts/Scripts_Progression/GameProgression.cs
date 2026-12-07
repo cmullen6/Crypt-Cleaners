@@ -29,6 +29,7 @@ public class GameProgression : MonoBehaviour
         public List<SavedEntry> resources = new List<SavedEntry>();
         public List<SavedEntry> upgrades = new List<SavedEntry>();
         public List<SavedEntry> repairs = new List<SavedEntry>();
+        public bool level2Unlocked;
     }
 
     private readonly Dictionary<ResourceType, int> resources =
@@ -40,10 +41,14 @@ public class GameProgression : MonoBehaviour
     private readonly Dictionary<string, int> repairs =
         new Dictionary<string, int>();
 
+    private bool level2Unlocked;
+
     private const string SaveKey = "CryptCleaners_Progression";
     private bool initialized;
 
     public event Action OnProgressionChanged;
+
+    public bool IsLevel2Unlocked => level2Unlocked;
 
     private void Awake()
     {
@@ -160,6 +165,15 @@ public class GameProgression : MonoBehaviour
         NotifyChanged();
     }
 
+    public void UnlockLevel2()
+    {
+        if (level2Unlocked)
+            return;
+
+        level2Unlocked = true;
+        NotifyChanged();
+    }
+
     public void NotifyChanged()
     {
         OnProgressionChanged?.Invoke();
@@ -171,6 +185,7 @@ public class GameProgression : MonoBehaviour
     public void SaveProgress()
     {
         SaveData data = new SaveData();
+        data.level2Unlocked = level2Unlocked;
 
         foreach (var pair in resources)
         {
@@ -214,6 +229,8 @@ public class GameProgression : MonoBehaviour
         if (data == null)
             return;
 
+        level2Unlocked = data.level2Unlocked;
+
         if (data.resources != null)
         {
             foreach (SavedEntry entry in data.resources)
@@ -250,6 +267,7 @@ public class GameProgression : MonoBehaviour
         PlayerPrefs.DeleteKey(SaveKey);
         PlayerPrefs.Save();
 
+        level2Unlocked = false;
         upgrades.Clear();
         repairs.Clear();
         InitializeResources();
