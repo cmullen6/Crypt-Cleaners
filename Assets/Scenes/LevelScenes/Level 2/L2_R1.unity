@@ -14585,7 +14585,6 @@ Transform:
   - {fileID: 528877244}
   - {fileID: 1729679432}
   - {fileID: 939815383}
-  - {fileID: 1972500538}
   - {fileID: 1143809425}
   - {fileID: 842467147}
   m_Father: {fileID: 0}
@@ -23968,12 +23967,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 962dd731f0761944bb9eab6585deff0c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  pausePanel: {fileID: 0}
-  controlsPanel: {fileID: 0}
-  settingsPanel: {fileID: 0}
-  itemsPanel: {fileID: 0}
-  buttonClickAudioClip: {fileID: 0}
-  upgradeAudioClip: {fileID: 0}
+  pausePanel: {fileID: 1500580930}
+  controlsPanel: {fileID: 1500580929}
+  settingsPanel: {fileID: 1500580928}
+  itemsPanel: {fileID: 1500580927}
+  buttonClickAudioClip: {fileID: 8300000, guid: b8a7f50cdde7c46498a14015fc0f4601, type: 3}
+  upgradeAudioClip: {fileID: 8300000, guid: 4ff76f16882f5834d8bc8a7557f45f64, type: 3}
 --- !u!4 &1146000364 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1226644196575277266, guid: 9b9f55fd62ecca34ab6c027f2256991f, type: 3}
@@ -29935,6 +29934,26 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!1 &1500580927 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3456579664206310273, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1500580923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1500580928 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2858497004227725808, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1500580923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1500580929 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1345063496673950152, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1500580923}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1500580930 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2367493300490416769, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1500580923}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1501924117
 GameObject:
   m_ObjectHideFlags: 0
@@ -38157,50 +38176,6 @@ Transform:
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 1925165739}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1972500536
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1972500538}
-  - component: {fileID: 1972500537}
-  m_Layer: 0
-  m_Name: Game Manager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1972500537
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1972500536}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb729f08f2d5fdc4db6fda8b6c7bbf6e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameManager
---- !u!4 &1972500538
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1972500536}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 719976671}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1974256412
 GameObject:
