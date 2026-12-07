@@ -2553,6 +2553,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ball and Chain_0 1 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4174,6 +4214,46 @@ PrefabInstance:
     - target: {fileID: 5121923607470654180, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_Name
       value: Ball and Chain_0 1 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6648,6 +6728,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ball and Chain_0 1 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8608,6 +8728,46 @@ PrefabInstance:
     - target: {fileID: 2664130964655058362, guid: a09694a700784e04a9424bb47d24c146, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
@@ -11098,6 +11258,46 @@ PrefabInstance:
     - target: {fileID: 5121923607470654180, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_Name
       value: Ball and Chain_0 1 (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15516,6 +15716,26 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
     m_RemovedGameObjects: []
@@ -17294,6 +17514,26 @@ PrefabInstance:
     - target: {fileID: 2664130964655058362, guid: a09694a700784e04a9424bb47d24c146, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
@@ -21458,6 +21698,46 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
     m_RemovedGameObjects: []
@@ -22351,6 +22631,46 @@ PrefabInstance:
     - target: {fileID: 5121923607470654180, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_Name
       value: Ball and Chain_0 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25179,7 +25499,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextSceneName: L2_Boss_Room
   requiresLevel2Unlocked: 0
-  level2SceneName: L2_R1
+  level2SceneName: L2_R3
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
   rewardAmount: 1
@@ -25258,7 +25578,7 @@ Transform:
   m_GameObject: {fileID: 1089316090}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -11.31, y: 14.2, z: 0}
+  m_LocalPosition: {x: -11.43, y: 14.2, z: 0}
   m_LocalScale: {x: 1, y: 2.0333, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -40319,6 +40639,46 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
     m_RemovedGameObjects: []
@@ -51360,6 +51720,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ball and Chain_0 1 (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -52202,6 +52602,46 @@ PrefabInstance:
     - target: {fileID: 2664130964655058362, guid: a09694a700784e04a9424bb47d24c146, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].resourceType
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[0].minimumAmount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].maximumAmount
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
+      propertyPath: possibleDrops.Array.data[1].minimumAmount
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
