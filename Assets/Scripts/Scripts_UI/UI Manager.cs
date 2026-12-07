@@ -139,6 +139,8 @@ public class UIManager : MonoBehaviour
 
         SceneManager.LoadScene(0);
 
+        Time.timeScale = 1f;
+
     }
 
     // On button click, closes application
