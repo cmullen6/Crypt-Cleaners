@@ -4,13 +4,15 @@ using UnityEngine.SceneManagement;
 
 public class ExitDoor : MonoBehaviour
 {
+    private const string Level2HubDoorTag = "Level2HubDoor";
+
     [Header("Next Room")]
     [SerializeField] private string nextSceneName;
 
-    [Tooltip("If enabled, requires Level 1 to be completed (Level 2 unlocked) before entering.")]
-    [SerializeField] private bool requiresLevel2Unlocked = false;
+    [Tooltip("Optional root object to enable/disable for the Level 2 hub door. Defaults to this GameObject.")]
+    [SerializeField] private GameObject doorRootOverride;
 
-    [Tooltip("Scene loaded when this door is a Level 2 door and Level 2 is unlocked.")]
+    [Tooltip("Scene loaded when this door leads to Level 2.")]
     [SerializeField] private string level2SceneName = "L2_R1";
 
     [Header("Reward Preview")]
@@ -26,18 +28,32 @@ public class ExitDoor : MonoBehaviour
     [SerializeField] private GameObject lockedVisual;
     [SerializeField] private GameObject unlockedVisual;
 
-
     [Header("Audio")]
     [SerializeField] private AudioClip doorOpenAudioClip;
     [SerializeField] private AudioClip doorCloseAudioClip;
     [SerializeField] private AudioClip enterDoorAudioClip;
 
-
     private bool hasExited;
+    private bool subscribedToProgression;
+
+    private GameObject DoorRoot => doorRootOverride != null ? doorRootOverride : gameObject;
+
+    private bool IsLevel2HubDoor()
+    {
+        if (CompareTag(Level2HubDoorTag))
+            return true;
+
+        string activeScene = SceneManager.GetActiveScene().name;
+        string target = !string.IsNullOrWhiteSpace(level2SceneName) ? level2SceneName : nextSceneName;
+
+        return (activeScene == "HUB" || activeScene.EndsWith("/HUB"))
+            && !string.IsNullOrWhiteSpace(target)
+            && (target == "L2_R1" || target.StartsWith("L2_"));
+    }
 
     private string ResolveTargetSceneName()
     {
-        if (requiresLevel2Unlocked)
+        if (IsLevel2HubDoor())
         {
             if (!string.IsNullOrWhiteSpace(level2SceneName))
                 return level2SceneName;
@@ -53,16 +69,42 @@ public class ExitDoor : MonoBehaviour
 
     private bool IsLevel2GateLocked()
     {
-        string targetScene = ResolveTargetSceneName();
-        bool isLevel2Door = requiresLevel2Unlocked || targetScene == "L2_R1" || targetScene.EndsWith("/L2_R1");
-        if (!isLevel2Door)
+        if (!IsLevel2HubDoor())
             return false;
 
         return GameProgression.Instance == null || !GameProgression.Instance.IsLevel2Unlocked;
     }
 
+    private void Awake()
+    {
+        SubscribeToProgression();
+
+        if (IsLevel2HubDoor())
+        {
+            bool unlocked = GameProgression.Instance != null && GameProgression.Instance.IsLevel2Unlocked;
+            if (!unlocked && DoorRoot != null)
+            {
+                DoorRoot.SetActive(false);
+            }
+        }
+    }
+
+    private void OnEnable()
+    {
+        hasExited = false;
+        SubscribeToProgression();
+        RefreshLevel2GateState();
+    }
+
+    private void OnDestroy()
+    {
+        UnsubscribeFromProgression();
+    }
+
     private void Start()
     {
+        SubscribeToProgression();
+
         if (randomizeReward)
         {
             CleaningManager.RollRandomReward(
@@ -70,12 +112,59 @@ public class ExitDoor : MonoBehaviour
         }
 
         UpdateRewardPreview();
+        RefreshLevel2GateState();
         UpdateDoorVisuals();
     }
 
     private void Update()
     {
+        SubscribeToProgression();
+        RefreshLevel2GateState();
         UpdateDoorVisuals();
+    }
+
+    private void SubscribeToProgression()
+    {
+        if (subscribedToProgression || GameProgression.Instance == null)
+            return;
+
+        GameProgression.Instance.OnProgressionChanged += HandleProgressionChanged;
+        subscribedToProgression = true;
+    }
+
+    private void UnsubscribeFromProgression()
+    {
+        if (!subscribedToProgression)
+            return;
+
+        if (GameProgression.Instance != null)
+        {
+            GameProgression.Instance.OnProgressionChanged -= HandleProgressionChanged;
+        }
+
+        subscribedToProgression = false;
+    }
+
+    private void HandleProgressionChanged()
+    {
+        RefreshLevel2GateState();
+        UpdateDoorVisuals();
+    }
+
+    public void RefreshLevel2GateState()
+    {
+        if (!IsLevel2HubDoor())
+            return;
+
+        bool shouldBeVisible =
+            GameProgression.Instance != null &&
+            GameProgression.Instance.IsLevel2Unlocked;
+
+        GameObject root = DoorRoot;
+        if (root != null && root.activeSelf != shouldBeVisible)
+        {
+            root.SetActive(shouldBeVisible);
+        }
     }
 
     private void UpdateRewardPreview()
@@ -95,35 +184,12 @@ public class ExitDoor : MonoBehaviour
 
         if (lockedVisual != null)
         {
-
             lockedVisual.SetActive(!unlocked);
-            /*
-            // Plays door close audio
-            if (doorCloseAudioClip != null)
-            {
-
-                AudioManager.instance.SoundFXPlay(doorCloseAudioClip, transform, 1f);
-
-            }
-
-            */
-
         }
 
         if (unlockedVisual != null)
         {
-
             unlockedVisual.SetActive(unlocked);
-            /*
-            // Plays door open audio
-            if (doorOpenAudioClip != null)
-            {
-
-                AudioManager.instance.SoundFXPlay(doorOpenAudioClip, transform, 1f);
-
-            }
-            */
-
         }
     }
 
@@ -162,7 +228,6 @@ public class ExitDoor : MonoBehaviour
             }
         }
 
-        // The next room will award the resource shown on this door
         CleaningManager.PrepareNextRoomReward(
             rewardResource, rewardAmount);
 
@@ -180,16 +245,5 @@ public class ExitDoor : MonoBehaviour
 
         Debug.Log("ExitDoor: Loading scene '" + targetScene + "'", this);
         SceneManager.LoadScene(targetScene);
-
-        /*
-        // Plays door enter audio
-        if (enterDoorAudioClip != null)
-        {
-
-            AudioManager.instance.SoundFXPlay(enterDoorAudioClip, transform, 1f);
-
-        }
-        */
-
     }
 }

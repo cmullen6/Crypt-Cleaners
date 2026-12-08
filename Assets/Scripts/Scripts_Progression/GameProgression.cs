@@ -72,6 +72,12 @@ public class GameProgression : MonoBehaviour
         OnProgressionChanged?.Invoke();
     }
 
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
+    }
+
     private void InitializeResources()
     {
         foreach (ResourceType type in Enum.GetValues(typeof(ResourceType)))
@@ -168,7 +174,10 @@ public class GameProgression : MonoBehaviour
     public void UnlockLevel2()
     {
         if (level2Unlocked)
+        {
+            NotifyChanged();
             return;
+        }
 
         level2Unlocked = true;
         NotifyChanged();
@@ -262,7 +271,7 @@ public class GameProgression : MonoBehaviour
         NotifyChanged();
     }
 
-    public void ResetProgressForTesting()
+    public void ResetProgress()
     {
         PlayerPrefs.DeleteKey(SaveKey);
         PlayerPrefs.Save();
@@ -272,5 +281,10 @@ public class GameProgression : MonoBehaviour
         repairs.Clear();
         InitializeResources();
         NotifyChanged();
+    }
+
+    public void ResetProgressForTesting()
+    {
+        ResetProgress();
     }
 }

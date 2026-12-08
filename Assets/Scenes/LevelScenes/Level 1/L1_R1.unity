@@ -19482,11 +19482,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   requiredCleanPercentage: 0.8
   rewardPrefab: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
-  possibleRewards: 0000000001000000020000000300000004000000i
+  possibleRewards: 00000000010000000200000003000000i
   minimumRewardAmount: 1
   maximumRewardAmount: 5
   rewardDestination: 1
-  rewardSpawnOffset: {x: 1, y: 0.25}
+  doorRewardOffset: {x: 0, y: -1}
   playerTag: Player
 --- !u!1 &1112663644
 GameObject:

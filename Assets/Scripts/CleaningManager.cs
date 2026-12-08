@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -35,9 +34,10 @@ public class CleaningManager : MonoBehaviour
     private ResourcePickup.RewardDestination rewardDestination =
         ResourcePickup.RewardDestination.CurrentRun;
 
+    [Tooltip("Offset relative to the ExitDoor position where the completion reward spawns.")]
     [SerializeField]
-    private Vector2 rewardSpawnOffset =
-        new Vector2(1f, 0.25f);
+    private Vector2 doorRewardOffset =
+        new Vector2(0f, -1.5f);
 
     [SerializeField] private string playerTag = "Player";
 
@@ -192,20 +192,37 @@ public class CleaningManager : MonoBehaviour
             return;
         }
 
-        GameObject player = GameObject.FindGameObjectWithTag(playerTag);
+        Vector3 spawnPosition;
+        ExitDoor exitDoor = FindFirstObjectByType<ExitDoor>();
 
-        if (player == null)
+        if (exitDoor != null)
         {
-            Debug.LogError(
-                "CleaningManager: Player not found.", this);
-            return;
+            spawnPosition = exitDoor.transform.position +
+                new Vector3(doorRewardOffset.x, doorRewardOffset.y, 0f);
+        }
+        else
+        {
+            GameObject player = GameObject.FindGameObjectWithTag(playerTag);
+            if (player != null)
+            {
+                Debug.LogWarning(
+                    "CleaningManager: No ExitDoor found in scene; falling back to Player position.",
+                    this);
+                spawnPosition = player.transform.position +
+                    new Vector3(doorRewardOffset.x, doorRewardOffset.y, 0f);
+            }
+            else
+            {
+                Debug.LogWarning(
+                    "CleaningManager: No ExitDoor or Player found in scene; using manager position.",
+                    this);
+                spawnPosition = transform.position +
+                    new Vector3(doorRewardOffset.x, doorRewardOffset.y, 0f);
+            }
         }
 
-        Vector3 position = player.transform.position +
-            new Vector3(rewardSpawnOffset.x, rewardSpawnOffset.y, 0f);
-
         GameObject reward = Instantiate(
-            rewardPrefab, position, Quaternion.identity);
+            rewardPrefab, spawnPosition, Quaternion.identity);
 
         ResourcePickup pickup = reward.GetComponent<ResourcePickup>();
 
@@ -217,10 +234,15 @@ public class CleaningManager : MonoBehaviour
             return;
         }
 
-        pickup.resourceType = roomRewardResource;
-        pickup.amount = roomRewardAmount;
-        pickup.destination = rewardDestination;
+        pickup.ConfigurePickup(
+            roomRewardResource,
+            roomRewardAmount,
+            rewardDestination
+        );
         pickup.playerTag = playerTag;
+
+        // Uncomment if you want the pickup to pop outward on spawn:
+        // pickup.LaunchPickup();
 
         rewardSpawned = true;
     }

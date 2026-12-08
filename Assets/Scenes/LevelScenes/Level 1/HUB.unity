@@ -940,7 +940,7 @@ GameObject:
   - component: {fileID: 256577751}
   m_Layer: 0
   m_Name: ExitDoor (1)
-  m_TagString: Untagged
+  m_TagString: Level2HubDoor
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1019,8 +1019,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: L2_R1
-  requiresLevel2Unlocked: 0
-  level2SceneName: HUB
+  doorRootOverride: {fileID: 0}
+  level2SceneName: L2_R1
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
   rewardAmount: 1
@@ -1340,7 +1340,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: L1_R1
-  requiresLevel2Unlocked: 0
+  doorRootOverride: {fileID: 0}
   level2SceneName: HUB
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
@@ -4105,7 +4105,7 @@ MonoBehaviour:
   startingResourceB: 0
   startingResourceC: 0
   startingResourceD: 0
-  loadSavedData: 1
+  loadSavedData: 0
 --- !u!4 &1287447853
 Transform:
   m_ObjectHideFlags: 0
@@ -4582,7 +4582,7 @@ MonoBehaviour:
   minimumRewardAmount: 1
   maximumRewardAmount: 5
   rewardDestination: 1
-  rewardSpawnOffset: {x: 1, y: 0.25}
+  doorRewardOffset: {x: 0, y: -1.5}
   playerTag: Player
 --- !u!1 &1461551685
 GameObject:
