@@ -9666,7 +9666,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2618870512373349587, guid: 83116fb1c736b314f900ca9768e602b3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -29687,7 +29687,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2618870512373349587, guid: 83116fb1c736b314f900ca9768e602b3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -34213,6 +34213,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileSpawner
   patternSequence:
   - {fileID: 11400000, guid: e90f618b9907c6a41a2cc78351fbe39e, type: 2}
+  - {fileID: 0}
   firePoint: {fileID: 1461477508}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
@@ -37547,6 +37548,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FINISHED (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 2520505428475483832, guid: be9e250cef5056d44847c4cd16e84358, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6925591530873479552, guid: be9e250cef5056d44847c4cd16e84358, type: 3}
       propertyPath: possibleDrops.Array.size
       value: 3
@@ -37609,7 +37614,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9009885772084928016, guid: be9e250cef5056d44847c4cd16e84358, type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -38129,7 +38134,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3404821338057776781, guid: 69d248598b763894588fc6c697922249, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4706921076971535884, guid: 69d248598b763894588fc6c697922249, type: 3}
       propertyPath: m_Name
@@ -39404,6 +39409,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileSpawner
   patternSequence:
   - {fileID: 11400000, guid: e90f618b9907c6a41a2cc78351fbe39e, type: 2}
+  - {fileID: 0}
   firePoint: {fileID: 966006317}
   fallbackProjectilePrefab: {fileID: 0}
   attackInterval: 2
