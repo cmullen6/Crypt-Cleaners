@@ -48,6 +48,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2304402903905935184, guid: 93a04586bfc768945a5f450754c5c992, type: 3}
+      propertyPath: m_Name
+      value: NewTrash_0 Variant 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2469106802033483501, guid: 93a04586bfc768945a5f450754c5c992, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 27.096132
+      objectReference: {fileID: 0}
+    - target: {fileID: 2469106802033483501, guid: 93a04586bfc768945a5f450754c5c992, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -11.5324
+      objectReference: {fileID: 0}
     - target: {fileID: 3992333456406049901, guid: 93a04586bfc768945a5f450754c5c992, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -76,6 +88,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -0.08
       objectReference: {fileID: 0}
+    - target: {fileID: 9013213685148330791, guid: 93a04586bfc768945a5f450754c5c992, type: 3}
+      propertyPath: possibleDrops.Array.data[1].pickupPrefab
+      value: 
+      objectReference: {fileID: 2190073991045277391, guid: 033e8dad187bfe242b189e3d66f1c1fa, type: 3}
+    - target: {fileID: 9013213685148330791, guid: 93a04586bfc768945a5f450754c5c992, type: 3}
+      propertyPath: possibleDrops.Array.data[2].pickupPrefab
+      value: 
+      objectReference: {fileID: 4406854119598803648, guid: c449eed236006b64bb7ae4d847f876a8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
