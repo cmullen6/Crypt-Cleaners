@@ -37397,8 +37397,8 @@ Transform:
   m_GameObject: {fileID: 1711775578}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -10.22, y: -8.58, z: 0}
-  m_LocalScale: {x: 1, y: 2.0333, z: 1}
+  m_LocalPosition: {x: 3.3399997, y: 10.349999, z: 0}
+  m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1606920521}
@@ -37441,7 +37441,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 0.83, y: 1.26}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -37463,6 +37463,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextSceneName: HUB
   requiresLevel2Unlocked: 0
+  level2SceneName: L2_R1
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
   rewardAmount: 1
@@ -37521,8 +37522,8 @@ SpriteRenderer:
   m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.37093058, g: 0.9748427, b: 0.5866347, a: 1}
+  m_Sprite: {fileID: 4460235665821377448, guid: d4b4c0a207cc8154caf83e646133f01a, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -46610,10 +46611,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   requiredCleanPercentage: 0.8
-  isBossRoom: 0
-  bossLichGemAmount: 1
-  bossRewardDoorOffset: {x: 1.25, y: 0}
-  launchBossReward: 1
   rewardPrefab: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
   possibleRewards: 0000000001000000020000000300000004000000i
   minimumRewardAmount: 1
