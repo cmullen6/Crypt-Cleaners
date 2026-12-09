@@ -18248,7 +18248,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: L2_R2
-  requiresLevel2Unlocked: 0
+  doorRootOverride: {fileID: 0}
   level2SceneName: L2_R1
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
@@ -34409,7 +34409,7 @@ MonoBehaviour:
   minimumRewardAmount: 1
   maximumRewardAmount: 5
   rewardDestination: 1
-  rewardSpawnOffset: {x: 1, y: 0.25}
+  doorRewardOffset: {x: 0, y: -1.5}
   playerTag: Player
 --- !u!1 &1731717750
 GameObject:
@@ -42010,50 +42010,6 @@ PrefabInstance:
     - target: {fileID: 2664130964655058362, guid: a09694a700784e04a9424bb47d24c146, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3704363558854851353, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[0].enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[1].enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[0].pickupPrefab
-      value: 
-      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[1].pickupPrefab
-      value: 
-      objectReference: {fileID: 4406854119598803648, guid: c449eed236006b64bb7ae4d847f876a8, type: 3}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[1].resourceType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[0].maximumAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[0].minimumAmount
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[1].maximumAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8910861579271166064, guid: a09694a700784e04a9424bb47d24c146, type: 3}
-      propertyPath: possibleDrops.Array.data[1].minimumAmount
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
