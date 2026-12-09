@@ -312,7 +312,7 @@ public class PlayerController : MonoBehaviour
 
         iFramesTimer = Mathf.Max(iFramesTimer, activeDuration);
 
-        if (spriteFlasher != null)
-            spriteFlasher.FlashWhite(activeDuration);
+        //if (spriteFlasher != null)
+          //  spriteFlasher.FlashWhite(activeDuration);
     }
 }
