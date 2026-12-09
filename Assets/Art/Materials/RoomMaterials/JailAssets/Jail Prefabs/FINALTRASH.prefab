@@ -22,11 +22,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 759709360638242904, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.19243
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: 759709360638242904, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.08
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: 4369217020886158154, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: possibleDrops.Array.size
@@ -101,12 +101,24 @@ PrefabInstance:
       value: Trash
       objectReference: {fileID: 0}
     - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5.5101
+      objectReference: {fileID: 0}
+    - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.5101
+      objectReference: {fileID: 0}
+    - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5.5101
+      objectReference: {fileID: 0}
+    - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.24
+      value: -13.137
       objectReference: {fileID: 0}
     - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -21.78
+      value: -17.209
       objectReference: {fileID: 0}
     - target: {fileID: 7202322474204331648, guid: 467629c1ac216d04c99348ae72c718fd, type: 3}
       propertyPath: m_LocalPosition.z
