@@ -2503,19 +2503,31 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1528729434}
+    m_TransformParent: {fileID: 972287584}
     m_Modifications:
     - target: {fileID: 2436189064558321717, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -14.63814
+      value: 5.9968753
       objectReference: {fileID: 0}
     - target: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -20.05838
+      value: 4.612499
       objectReference: {fileID: 0}
     - target: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
       propertyPath: m_LocalPosition.z
@@ -18811,7 +18823,7 @@ MonoBehaviour:
   minimumRewardAmount: 1
   maximumRewardAmount: 5
   rewardDestination: 1
-  rewardSpawnOffset: {x: 1, y: 0.25}
+  doorRewardOffset: {x: 0, y: -1.5}
   playerTag: Player
 --- !u!1 &818296878
 GameObject:
@@ -22648,49 +22660,12 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ball and Chain_0 1
       objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[0].enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[1].enabled
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[0].pickupPrefab
-      value: 
-      objectReference: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[1].pickupPrefab
-      value: 
-      objectReference: {fileID: 4406854119598803648, guid: c449eed236006b64bb7ae4d847f876a8, type: 3}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[1].resourceType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[0].maximumAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[0].minimumAmount
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[1].maximumAmount
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 5874408879194487812, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
-      propertyPath: possibleDrops.Array.data[1].minimumAmount
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 4678799862633263798, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 137304994}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 68a44cdd9e44cd341ae34d38a1e649cc, type: 3}
 --- !u!4 &972287584 stripped
@@ -25514,7 +25489,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: L2_Boss_Room
-  requiresLevel2Unlocked: 0
+  doorRootOverride: {fileID: 0}
   level2SceneName: L2_R3
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
@@ -39521,7 +39496,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 972287584}
-  - {fileID: 137304994}
   - {fileID: 2000664284}
   - {fileID: 226060484}
   - {fileID: 564267491}

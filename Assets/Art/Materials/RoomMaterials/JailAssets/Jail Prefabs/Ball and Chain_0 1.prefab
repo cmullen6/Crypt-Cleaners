@@ -255,8 +255,8 @@ Transform:
   m_GameObject: {fileID: 4064503027535243380}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: -0.237, y: 0.01454, z: 0}
-  m_LocalScale: {x: 1.2027467, y: 1.4404953, z: 1.3002683}
+  m_LocalPosition: {x: -0.31337, y: -0.047223, z: 0}
+  m_LocalScale: {x: 1.8760444, y: 2.2468846, z: 2.0281584}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4678799862633263798}
@@ -443,7 +443,17 @@ MonoBehaviour:
   maxResourceTypes: 2
   rewardDestination: 1
   dropRadius: 0.5
-  possibleDrops: []
+  possibleDrops:
+  - enabled: 1
+    resourceType: 0
+    pickupPrefab: {fileID: 3926332826228217143, guid: ecdb356c36a123b48913e71bc4806933, type: 3}
+    minimumAmount: 1
+    maximumAmount: 2
+  - enabled: 1
+    resourceType: 1
+    pickupPrefab: {fileID: 4406854119598803648, guid: c449eed236006b64bb7ae4d847f876a8, type: 3}
+    minimumAmount: 1
+    maximumAmount: 2
 --- !u!1 &5733848926977187515
 GameObject:
   m_ObjectHideFlags: 0
