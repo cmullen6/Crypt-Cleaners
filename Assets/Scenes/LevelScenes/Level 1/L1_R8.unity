@@ -18052,6 +18052,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: BookLeftFin
       objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5.6544304
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.6544304
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5.6544323
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.24191
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.1837
+      objectReference: {fileID: 0}
     - target: {fileID: 3558489060753920641, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
       propertyPath: possibleDrops.Array.size
       value: 3
@@ -21124,7 +21144,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: Boss_Room
-  requiresLevel2Unlocked: 0
+  doorRootOverride: {fileID: 0}
   level2SceneName: L2_R1
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
@@ -31697,6 +31717,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1039594400}
     m_Modifications:
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5.812467
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.812467
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5.812469
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.36437
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.046956
+      objectReference: {fileID: 0}
     - target: {fileID: 4109517645267226905, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -33120,6 +33160,26 @@ PrefabInstance:
     - target: {fileID: 2949917776481914063, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
       propertyPath: m_Name
       value: BookLeftFin
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 6.5097904
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 6.5097904
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 6.509793
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.30491
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.10562
       objectReference: {fileID: 0}
     - target: {fileID: 3558489060753920641, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
       propertyPath: possibleDrops.Array.size
@@ -38146,6 +38206,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: BookLeftFin (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 6.33385
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 6.33385
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 6.3338523
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.29194
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.12169
+      objectReference: {fileID: 0}
     - target: {fileID: 3558489060753920641, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
       propertyPath: possibleDrops.Array.size
       value: 3
@@ -39683,7 +39763,7 @@ MonoBehaviour:
   minimumRewardAmount: 1
   maximumRewardAmount: 5
   rewardDestination: 1
-  rewardSpawnOffset: {x: 1, y: 0.25}
+  doorRewardOffset: {x: 0, y: -1.5}
   playerTag: Player
 --- !u!1001 &1734644257
 PrefabInstance:
@@ -43999,6 +44079,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1039594400}
     m_Modifications:
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5.332173
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.332173
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5.332175
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.46
+      objectReference: {fileID: 0}
     - target: {fileID: 4109517645267226905, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.91
@@ -48074,6 +48174,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: BookSliderR (4) Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 7.0132704
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 7.0132704
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 7.013273
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.34198
+      objectReference: {fileID: 0}
+    - target: {fileID: 3087440455306498107, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.05968
+      objectReference: {fileID: 0}
     - target: {fileID: 5928583199982940614, guid: 2b8c08f47e40def4fa530520adf859d0, type: 3}
       propertyPath: m_LocalPosition.x
       value: -66.51
@@ -48127,6 +48247,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1039594400}
     m_Modifications:
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5.999601
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.999601
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5.999603
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.37813
+      objectReference: {fileID: 0}
+    - target: {fileID: 2210806436378814391, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.064009
+      objectReference: {fileID: 0}
     - target: {fileID: 4109517645267226905, guid: 2dc728a6eca5bb440a532d2faae62fb6, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.09
