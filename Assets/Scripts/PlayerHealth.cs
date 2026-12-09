@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Audio;
@@ -25,6 +26,10 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private AudioClip playerDeathAudioClip;
     [SerializeField] private AudioClip resurrectAudioClip;
 
+    [Header("Hit Image")]
+    [SerializeField] private Image hitImage;
+
+
     private int currentHealth;
     private bool isDead;
     private bool deathSequenceStarted;
@@ -50,6 +55,8 @@ public class PlayerHealth : MonoBehaviour
     {
         if (losePanel != null)
             losePanel.SetActive(false);
+
+        hitImage.CrossFadeAlpha(0f, 0f, true);
 
         Cursor.visible = false;
     }
@@ -92,6 +99,8 @@ public class PlayerHealth : MonoBehaviour
         {
 
             AudioManager.instance.RandomSoundFXPlay(playerDamageAudioClips, transform, 1f);
+
+            UpdateHitUI();
 
         }
 
@@ -204,4 +213,21 @@ public class PlayerHealth : MonoBehaviour
         isDead = currentHealth <= 0;
         deathSequenceStarted = false;
     }
+
+    // Hit image flasher
+    private void UpdateHitUI()
+    {
+        if (hitImage == null)
+            return;
+
+
+        hitImage.CrossFadeAlpha(155f, 0.20f, true);
+
+
+        hitImage.CrossFadeAlpha(0f, 0.15f, true);
+
+
+    }
+
+
 }

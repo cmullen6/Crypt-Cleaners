@@ -4690,6 +4690,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.32, y: 0.32}
   m_EdgeRadius: 0
+--- !u!114 &284518020 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4153038137087436731, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 2031094292}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &302761492
 GameObject:
   m_ObjectHideFlags: 0
@@ -10360,6 +10371,10 @@ PrefabInstance:
       propertyPath: cooldownImage
       value: 
       objectReference: {fileID: 2031094295}
+    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: hitImage
+      value: 
+      objectReference: {fileID: 284518020}
     - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: losePanel
       value: 
@@ -37462,7 +37477,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   nextSceneName: HUB
-  requiresLevel2Unlocked: 0
+  doorRootOverride: {fileID: 0}
   level2SceneName: L2_R1
   rewardPreviewText: {fileID: 0}
   rewardResource: 0
@@ -46620,7 +46635,7 @@ MonoBehaviour:
   minimumRewardAmount: 1
   maximumRewardAmount: 5
   rewardDestination: 1
-  rewardSpawnOffset: {x: 1, y: 0.25}
+  doorRewardOffset: {x: 0, y: -1.5}
   playerTag: Player
 --- !u!1 &2077953437
 GameObject:

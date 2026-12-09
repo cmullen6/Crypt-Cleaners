@@ -26291,6 +26291,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1462037963}
     - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: hitImage
+      value: 
+      objectReference: {fileID: 1955250903}
+    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: losePanel
       value: 
       objectReference: {fileID: 1955250909}
@@ -45890,6 +45894,17 @@ RectTransform:
 --- !u!114 &1955250902 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5172339884198886070, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1955250900}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &1955250903 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4153038137087436731, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
   m_PrefabInstance: {fileID: 1955250900}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}

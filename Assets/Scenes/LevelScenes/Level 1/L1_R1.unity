@@ -20417,6 +20417,17 @@ MonoBehaviour:
   enemyAudioClips:
   - {fileID: 8300000, guid: 21cb3cae46a94204eb56bb077ca86662, type: 3}
   - {fileID: 8300000, guid: 85461c632cfea394e9ab42b26103cb89, type: 3}
+--- !u!114 &1173438522 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4153038137087436731, guid: 6267ac4e7c5cae543bf4509c6015543b, type: 3}
+  m_PrefabInstance: {fileID: 1809716800}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1174907376
 GameObject:
   m_ObjectHideFlags: 0
@@ -27438,17 +27449,13 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1809716803}
     - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
+      propertyPath: hitImage
+      value: 
+      objectReference: {fileID: 1173438522}
+    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: losePanel
       value: 
       objectReference: {fileID: 1809716808}
-    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: respawnButton
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2884992726650465142, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: resurrectText
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 3393782586800000764, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.611307
@@ -27494,21 +27501,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1675082368}
     - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[1]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: 'gooSurfaces.Array.data[2]'
       value: 
       objectReference: {fileID: 1344153888}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[3]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[4]'
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: 'gooSurfaces.Array.data[5]'
       value: 
@@ -27517,34 +27512,6 @@ PrefabInstance:
       propertyPath: 'gooSurfaces.Array.data[6]'
       value: 
       objectReference: {fileID: 1410153661}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[7]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[8]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[9]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[10]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[11]'
-      value: 
-      objectReference: {fileID: 1675082368}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[12]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 3736398936348669313, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
-      propertyPath: 'gooSurfaces.Array.data[13]'
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 3916632240326318327, guid: fa7465f609d16994eb8d283cfb651dcc, type: 3}
       propertyPath: m_Name
       value: Player
